@@ -1,0 +1,957 @@
+relation,display_relation,x_index,x_id,x_type,x_name,x_source,y_index,y_id,y_type,y_name,y_source
+disease_disease,parent-child,35960,43786,disease,serositis,MONDO,35638,21166,disease,inflammatory disease,MONDO
+disease_disease,parent-child,83789,43789,disease,serum sickness,MONDO,37791,2459_7004_25512,disease,hypersensitivity disease,MONDO_grouped
+disease_disease,parent-child,84275,43797,disease,spinal cord injury,MONDO,36719,2545,disease,spinal cord disease,MONDO
+disease_disease,parent-child,84275,43797,disease,spinal cord injury,MONDO,39822,44745,disease,nervous system injury,MONDO
+disease_disease,parent-child,84275,43797,disease,spinal cord injury,MONDO,37729,37747,disease,spinal injury,MONDO
+disease_disease,parent-child,99848,43836,disease,"tuberculosis, spinal",MONDO,39829,5962,disease,skeletal tuberculosis,MONDO
+disease_disease,parent-child,99848,43836,disease,"tuberculosis, spinal",MONDO,35600,812,disease,vertebral column disease,MONDO
+disease_disease,parent-child,37429,43839,disease,ulcer disease,MONDO,37710,21178,disease,injury,MONDO
+disease_disease,parent-child,99849,43862,disease,voice disorders,MONDO,35674,4382,disease,laryngeal disease,MONDO
+disease_disease,parent-child,95146,43875,disease,tumor lysis syndrome,MONDO,27277,13081_14054_16537,disease,lymphoproliferative syndrome,MONDO_grouped
+disease_disease,parent-child,95146,43875,disease,tumor lysis syndrome,MONDO,35515,19052,disease,inborn errors of metabolism,MONDO
+disease_disease,parent-child,95146,43875,disease,tumor lysis syndrome,MONDO,35468,21058,disease,neoplastic syndrome,MONDO
+disease_disease,parent-child,38402,43878,disease,hereditary optic atrophy,MONDO,39830,1084,disease,primary optic atrophy,MONDO
+disease_disease,parent-child,38402,43878,disease,hereditary optic atrophy,MONDO,35480,24237,disease,inherited neurodegenerative disorder,MONDO
+disease_disease,parent-child,37641,43885,disease,eye infectious disease,MONDO,35584,5113_5550_5108,disease,infectious disease,MONDO_grouped
+disease_disease,parent-child,37641,43885,disease,eye infectious disease,MONDO,35823,5328,disease,eye disease,MONDO
+disease_disease,parent-child,99850,43892,disease,prosthesis-related infectious disease,MONDO,35584,5113_5550_5108,disease,infectious disease,MONDO_grouped
+disease_disease,parent-child,99851,43895,disease,ankle injury,MONDO,37710,21178,disease,injury,MONDO
+disease_disease,parent-child,99851,43895,disease,ankle injury,MONDO,36393,44989,disease,foot disease,MONDO
+disease_disease,parent-child,99852,43904,disease,"leishmaniasis, diffuse cutaneous",MONDO,33316,11989_5446,disease,leishmaniasis,MONDO_grouped
+disease_disease,parent-child,37541,43905_2572_1255_3479_43919,disease,pneumonitis,MONDO_grouped,35638,21166,disease,inflammatory disease,MONDO
+disease_disease,parent-child,37541,43905_2572_1255_3479_43919,disease,pneumonitis,MONDO_grouped,35833,5275,disease,lung disease,MONDO
+disease_disease,parent-child,37541,43905_2572_1255_3479_43919,disease,pneumonitis,MONDO_grouped,36836,15925_17031_17030_17034,disease,interstitial lung disease,MONDO_grouped
+disease_disease,parent-child,37541,43905_2572_1255_3479_43919,disease,pneumonitis,MONDO_grouped,36371,43459,disease,radiation-induced disorder,MONDO
+disease_disease,parent-child,32619,18056_6572_16767_43923_16769_16770,disease,lichen planus,MONDO_grouped,35829,6858,disease,mouth disease,MONDO
+disease_disease,parent-child,37847,43953,disease,burkholderia infectious disease,MONDO,36327,21678,disease,gram-negative bacterial infections,MONDO
+disease_disease,parent-child,99853,43959,disease,pseudolymphoma,MONDO,35769,5833,disease,lymphatic system disease,MONDO
+disease_disease,parent-child,38875,16058_43969,disease,paroxysmal dystonia,MONDO_grouped,27933,8187_2050_5618_5451_5371_100081_5383_1942_1098_3265_11924_12384,disease,anxiety disorder,MONDO_grouped
+disease_disease,parent-child,83902,43975,disease,autonomic dysreflexia,MONDO,36136,1292,disease,autonomic nervous system disease,MONDO
+disease_disease,parent-child,99854,43982,disease,cubital tunnel syndrome,MONDO,36219,7006,disease,ulnar neuropathy,MONDO
+disease_disease,parent-child,94879,43985,disease,central nervous system lupus,MONDO,37699,568,disease,autoimmune disease of central nervous system,MONDO
+disease_disease,parent-child,94879,43985,disease,central nervous system lupus,MONDO,29182,7915,disease,systemic lupus erythematosus (disease),MONDO
+disease_disease,parent-child,99855,43988,disease,zoster sine herpete,MONDO,37845,5609,disease,herpes zoster,MONDO
+disease_disease,parent-child,99856,43994,disease,acute cholecystitis,MONDO,37628,2155,disease,cholecystitis,MONDO
+disease_disease,parent-child,99857,44001,disease,"hearing loss, mixed conductive-sensorineural",MONDO,39024,5365_20677,disease,hearing loss disorder,MONDO_grouped
+disease_disease,parent-child,39477,44013,disease,puerperal disorder,MONDO,35856,1,disease,disease or disorder,MONDO
+disease_disease,parent-child,99858,44014,disease,postpartum thyroiditis,MONDO,37749,5623,disease,autoimmune thyroid disease,MONDO
+disease_disease,parent-child,99858,44014,disease,postpartum thyroiditis,MONDO,39477,44013,disease,puerperal disorder,MONDO
+disease_disease,parent-child,84220,44033,disease,posterior leukoencephalopathy syndrome,MONDO,39831,6796,disease,hypertensive encephalopathy,MONDO
+disease_disease,parent-child,84220,44033,disease,posterior leukoencephalopathy syndrome,MONDO,35690,2254,disease,syndromic disease,MONDO
+disease_disease,parent-child,99859,44037,disease,livedo reticularis,MONDO,38169,19293,disease,skin vascular disease,MONDO
+disease_disease,parent-child,99859,44037,disease,livedo reticularis,MONDO,35931,5294,disease,peripheral vascular disease,MONDO
+disease_disease,parent-child,39832,44067,disease,"candidiasis, invasive",MONDO,35873,2026,disease,candidiasis,MONDO
+disease_disease,parent-child,83989,44070,disease,candidemia,MONDO,39832,44067,disease,"candidiasis, invasive",MONDO
+disease_disease,parent-child,99860,44079,disease,cardio-renal syndrome,MONDO,37659,5252,disease,heart failure,MONDO
+disease_disease,parent-child,99860,44079,disease,cardio-renal syndrome,MONDO,35690,2254,disease,syndromic disease,MONDO
+disease_disease,parent-child,36409,44083,disease,alternariosis,MONDO,35543,2041,disease,fungal infectious disease,MONDO
+disease_disease,parent-child,99861,44092,disease,collagenous sprue,MONDO,37635,15188,disease,metabolic disease with intestinal involvement,MONDO
+disease_disease,parent-child,99862,44098,disease,ovarian ectopic pregnancy,MONDO,39827,755,disease,ectopic pregnancy,MONDO
+disease_disease,parent-child,99862,44098,disease,ovarian ectopic pregnancy,MONDO,36424,5558,disease,ovarian disease,MONDO
+disease_disease,parent-child,99863,44101,disease,"pregnancy, cornual",MONDO,39827,755,disease,ectopic pregnancy,MONDO
+disease_disease,parent-child,99863,44101,disease,"pregnancy, cornual",MONDO,35683,2654,disease,uterine disease,MONDO
+disease_disease,parent-child,99864,44113,disease,bullous systemic lupus erythematosus,MONDO,38342,4670_5282_19561,disease,lupus erythematosus,MONDO_grouped
+disease_disease,parent-child,99864,44113,disease,bullous systemic lupus erythematosus,MONDO,29182,7915,disease,systemic lupus erythematosus (disease),MONDO
+disease_disease,parent-child,36182,4860_44137,disease,vitreous disease,MONDO_grouped,33025,5854_3900_16663,disease,connective tissue disease,MONDO_grouped
+disease_disease,parent-child,36182,4860_44137,disease,vitreous disease,MONDO_grouped,35823,5328,disease,eye disease,MONDO
+disease_disease,parent-child,99865,44138,disease,hyalitis,MONDO,33511,6806,disease,intermediate uveitis (disease),MONDO
+disease_disease,parent-child,99865,44138,disease,hyalitis,MONDO,36182,4860_44137,disease,vitreous disease,MONDO_grouped
+disease_disease,parent-child,99866,44141_44144,disease,panic disorder without or with agoraphobia,MONDO_grouped,27933,8187_2050_5618_5451_5371_100081_5383_1942_1098_3265_11924_12384,disease,anxiety disorder,MONDO_grouped
+disease_disease,parent-child,99866,44141_44144,disease,panic disorder without or with agoraphobia,MONDO_grouped,39833,3709,disease,agoraphobia,MONDO
+disease_disease,parent-child,38804,44200,disease,T-B+ severe combined immunodeficiency,MONDO,35745,15974,disease,severe combined immunodeficiency (disease),MONDO
+disease_disease,parent-child,39074,44201,disease,T+ B+ severe combined immunodeficiency,MONDO,35745,15974,disease,severe combined immunodeficiency (disease),MONDO
+disease_disease,parent-child,29458,7494_12603_44202,disease,episodic kinesigenic dyskinesia,MONDO_grouped,29166,12629_7326_15427,disease,paroxysmal dyskinesia,MONDO_grouped
+disease_disease,parent-child,31583,7628_44203,disease,foveal hypoplasia,MONDO_grouped,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,39047,44209,disease,disorder of lectin complement activation pathway,MONDO,35434,3832,disease,complement deficiency,MONDO
+disease_disease,parent-child,38911,984_44210,disease,thalassemia,MONDO_grouped,30371,13517,disease,beta-thalassemia HBB/LCRB,MONDO
+disease_disease,parent-child,83933,44211_44212_44213,disease,idiopathic urticaria,MONDO_grouped,33683,5492,disease,urticaria (disease),MONDO
+disease_disease,parent-child,83933,44211_44212_44213,disease,idiopathic urticaria,MONDO_grouped,35478,20683,disease,acute disease,MONDO
+disease_disease,parent-child,28371,44301,disease,"aortic aneurysm, familial thoracic 11, susceptibility to",MONDO,32443,19625_17311,disease,thoracic aortic aneurysm and aortic dissection,MONDO_grouped
+disease_disease,parent-child,28371,44301,disease,"aortic aneurysm, familial thoracic 11, susceptibility to",MONDO,35439,20573,disease,inherited disease susceptibility,MONDO
+disease_disease,parent-child,28870,44302,disease,"congenital heart defects, dysmorphic facial features, and intellectual developmental disorder",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,31025,44303,disease,congenital heart defects and ectodermal dysplasia,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,30329,44304,disease,hyperphenylalaninemia due to DNAJC12 deficiency,MONDO,35458,6025,disease,autosomal recessive disease,MONDO
+disease_disease,parent-child,30329,44304,disease,hyperphenylalaninemia due to DNAJC12 deficiency,MONDO,35886,18329,disease,persistent combined dystonia,MONDO
+disease_disease,parent-child,30329,44304,disease,hyperphenylalaninemia due to DNAJC12 deficiency,MONDO,35505,19058,disease,neurometabolic disease,MONDO
+disease_disease,parent-child,30329,44304,disease,hyperphenylalaninemia due to DNAJC12 deficiency,MONDO,38256,17756,disease,disorder of pterin metabolism,MONDO
+disease_disease,parent-child,31230,44306,disease,"neurodevelopmental disorder with epilepsy, cataracts, feeding difficulties, and delayed brain myelination",MONDO,36976,17663,disease,inherited tremor disorder,MONDO
+disease_disease,parent-child,31230,44306,disease,"neurodevelopmental disorder with epilepsy, cataracts, feeding difficulties, and delayed brain myelination",MONDO,37521,20225,disease,syndromic cataract,MONDO
+disease_disease,parent-child,31230,44306,disease,"neurodevelopmental disorder with epilepsy, cataracts, feeding difficulties, and delayed brain myelination",MONDO,38658,15653,disease,monogenic epilepsy,MONDO
+disease_disease,parent-child,31230,44306,disease,"neurodevelopmental disorder with epilepsy, cataracts, feeding difficulties, and delayed brain myelination",MONDO,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,31145,44311,disease,"brachycephaly, trichomegaly, and developmental delay",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,32150,44312,disease,immunoskeletal dysplasia with neurodevelopmental abnormalities,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,29299,44316,disease,"thrombocytopenia, anemia, and myelofibrosis",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,29527,44318,disease,intellectual developmental disorder with gastrointestinal difficulties and high pain threshold,MONDO,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,29279,32832_44319,disease,intellectual developmental disorder with dysmorphic facies,MONDO_grouped,35512,2320,disease,congenital nervous system disorder,MONDO
+disease_disease,parent-child,29279,32832_44319,disease,intellectual developmental disorder with dysmorphic facies,MONDO_grouped,35496,15159,disease,multiple congenital anomalies/dysmorphic syndrome-intellectual disability,MONDO
+disease_disease,parent-child,29279,32832_44319,disease,intellectual developmental disorder with dysmorphic facies,MONDO_grouped,38658,15653,disease,monogenic epilepsy,MONDO
+disease_disease,parent-child,29279,32832_44319,disease,intellectual developmental disorder with dysmorphic facies,MONDO_grouped,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,31035,44321,disease,structural heart defects and renal anomalies syndrome,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,30808,44322,disease,intellectual developmental disorder with neuropsychiatric features,MONDO,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,29516,44323,disease,Rahman syndrome,MONDO,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,28671,44324,disease,Al Kaissi syndrome,MONDO,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,29487,44326,disease,developmental delay and seizures with or without movement abnormalities,MONDO,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,27965,44327,disease,polycystic liver disease 4 with or without kidney cysts,MONDO,38423,447,disease,autosomal dominant polycystic liver disease,MONDO
+disease_disease,parent-child,32719,44331_16408_19858_18612_16410_15792_16409,disease,congenital hypothyroidism,MONDO_grouped,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,27708,44332,disease,childhood-onset benign chorea with striatal involvement,MONDO,36291,17646,disease,neurodegenerative disease with chorea,MONDO
+disease_disease,parent-child,27708,44332,disease,childhood-onset benign chorea with striatal involvement,MONDO,36976,17663,disease,inherited tremor disorder,MONDO
+disease_disease,parent-child,27708,44332,disease,childhood-onset benign chorea with striatal involvement,MONDO,29652,11487_11299_11671_15548,disease,Huntington disease-like,MONDO_grouped
+disease_disease,parent-child,99867,44333,disease,alcohol-induced Wernicke-Korsakoff's syndrome,MONDO,39834,21702,disease,alcohol amnestic disorder,MONDO
+disease_disease,parent-child,99867,44333,disease,alcohol-induced Wernicke-Korsakoff's syndrome,MONDO,30715,10198,disease,Wernicke-Korsakoff syndrome,MONDO
+disease_disease,parent-child,35933,44335,disease,benign soft tissue neoplasm,MONDO,36709,6424,disease,soft tissue neoplasm,MONDO
+disease_disease,parent-child,35933,44335,disease,benign soft tissue neoplasm,MONDO,35782,654_21581_44334,disease,connective and soft tissue neoplasm,MONDO_grouped
+disease_disease,parent-child,36697,44336,disease,colorectal signet ring cell carcinoma,MONDO,36762,5092,disease,signet ring cell carcinoma,MONDO
+disease_disease,parent-child,36697,44336,disease,colorectal signet ring cell carcinoma,MONDO,36541,5008,disease,colorectal adenocarcinoma,MONDO
+disease_disease,parent-child,37393,44337,disease,stromal sarcoma,MONDO,36078,18078,disease,soft tissue sarcoma,MONDO
+disease_disease,parent-child,38870,44338,disease,autoimmune primary ovarian failure,MONDO,36043,5387_19852_19851,disease,primary ovarian failure,MONDO_grouped
+disease_disease,parent-child,38870,44338,disease,autoimmune primary ovarian failure,MONDO,39705,601,disease,autoimmune disease of urogenital tract,MONDO
+disease_disease,parent-child,38870,44338,disease,autoimmune primary ovarian failure,MONDO,37704,569,disease,autoimmune disease of endocrine system,MONDO
+disease_disease,parent-child,94832,44339,disease,lumbar disc degenerative disorder,MONDO,35603,44965,disease,abdominal and pelvic region disorder,MONDO
+disease_disease,parent-child,94832,44339,disease,lumbar disc degenerative disorder,MONDO,39835,11385,disease,intervertebral disc degenerative disorder,MONDO
+disease_disease,parent-child,99868,44342,disease,thoracic disc degenerative disorder,MONDO,36173,651,disease,thoracic disease,MONDO
+disease_disease,parent-child,99868,44342,disease,thoracic disc degenerative disorder,MONDO,39835,11385,disease,intervertebral disc degenerative disorder,MONDO
+disease_disease,parent-child,99869,44343,disease,cervical disc degenerative disorder,MONDO,36574,21059,disease,head or neck disease/disorder,MONDO
+disease_disease,parent-child,99869,44343,disease,cervical disc degenerative disorder,MONDO,39835,11385,disease,intervertebral disc degenerative disorder,MONDO
+disease_disease,parent-child,99870,44344,disease,Schistosoma japonicum infectious disease,MONDO,36112,15254,disease,schistosomiasis,MONDO
+disease_disease,parent-child,94995,44345,disease,Schistosoma mansoni infectious disease,MONDO,36112,15254,disease,schistosomiasis,MONDO
+disease_disease,parent-child,39468,44346,disease,echinococcus granulosus infectious disease,MONDO,35566,5738,disease,echinococcosis,MONDO
+disease_disease,parent-child,37701,44347,disease,erythrocyte disease,MONDO,35760,5570,disease,hematologic disease,MONDO
+disease_disease,parent-child,37701,44347,disease,erythrocyte disease,MONDO,36571,44979,disease,disease by cell type,MONDO
+disease_disease,parent-child,35958,19050_4781_44348_44349,disease,hemoglobinopathy,MONDO_grouped,37701,44347,disease,erythrocyte disease,MONDO
+disease_disease,parent-child,28476,44350,disease,"hyperparathyroidism, primary, caused by water clear cell hyperplasia",MONDO,32240,20524,disease,primary parathyroid hyperplasia,MONDO
+disease_disease,parent-child,99871,44351,disease,Schistosoma intercalatum infectious disease,MONDO,36112,15254,disease,schistosomiasis,MONDO
+disease_disease,parent-child,33528,44354,disease,Rosai-Dorfman disease,MONDO,36458,15531_17025_18310_17036_17029,disease,Langerhans cell histiocytosis,MONDO_grouped
+disease_disease,parent-child,99872,44355,disease,isolated sternocostoclavicular hyperostosis,MONDO,36158,5554,disease,rheumatologic disorder,MONDO
+disease_disease,parent-child,99873,44406,disease,arthrogryposis-ectodermal dysplasia-other anomalies syndrome,MONDO,30336,10001_19287_23046_23048,disease,ectodermal dysplasia syndrome,MONDO_grouped
+disease_disease,parent-child,99873,44406,disease,arthrogryposis-ectodermal dysplasia-other anomalies syndrome,MONDO,38153,19942,disease,distal arthrogryposis,MONDO
+disease_disease,parent-child,99874,44617,disease,X-linked keloid scarring-reduced joint mobility-increased optic cup-to-disc ratio syndrome,MONDO,38028,19268,disease,epidermal disease,MONDO
+disease_disease,parent-child,99874,44617,disease,X-linked keloid scarring-reduced joint mobility-increased optic cup-to-disc ratio syndrome,MONDO,38450,18609,disease,syndromic hereditary optic neuropathy,MONDO
+disease_disease,parent-child,99874,44617,disease,X-linked keloid scarring-reduced joint mobility-increased optic cup-to-disc ratio syndrome,MONDO,38159,19690,disease,filamin-related bone disorder,MONDO
+disease_disease,parent-child,99874,44617,disease,X-linked keloid scarring-reduced joint mobility-increased optic cup-to-disc ratio syndrome,MONDO,35827,24255,disease,genetic skin disease,MONDO
+disease_disease,parent-child,99874,44617,disease,X-linked keloid scarring-reduced joint mobility-increased optic cup-to-disc ratio syndrome,MONDO,35599,18454,disease,dysostosis of genetic origin,MONDO
+disease_disease,parent-child,33420,44618,disease,CLCN4-related X-linked intellectual disability syndrome,MONDO,38443,20119,disease,X-linked syndromic intellectual disability,MONDO
+disease_disease,parent-child,99875,44619,disease,propylthiouracil embryofetopathy,MONDO,38625,15323,disease,teratogenic Pierre Robin syndrome,MONDO
+disease_disease,parent-child,99875,44619,disease,propylthiouracil embryofetopathy,MONDO,38626,16677,disease,toxic or drug-related embryofetopathy,MONDO
+disease_disease,parent-child,32260,44621,disease,16p12.1p12.3 triplication syndrome,MONDO,35512,2320,disease,congenital nervous system disorder,MONDO
+disease_disease,parent-child,32260,44621,disease,16p12.1p12.3 triplication syndrome,MONDO,35464,19117,disease,genetic nervous system disorder,MONDO
+disease_disease,parent-child,32260,44621,disease,16p12.1p12.3 triplication syndrome,MONDO,38912,16949,disease,partial duplication of the short arm of chromosome 16,MONDO
+disease_disease,parent-child,32260,44621,disease,16p12.1p12.3 triplication syndrome,MONDO,35496,15159,disease,multiple congenital anomalies/dysmorphic syndrome-intellectual disability,MONDO
+disease_disease,parent-child,32260,44621,disease,16p12.1p12.3 triplication syndrome,MONDO,35498,43005,disease,genetic multiple congenital anomalies/dysmorphic syndrome,MONDO
+disease_disease,parent-child,32260,44621,disease,16p12.1p12.3 triplication syndrome,MONDO,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,99876,44622,disease,EMILIN-1-related connective tissue disease,MONDO,35455,20127,disease,genetic peripheral neuropathy,MONDO
+disease_disease,parent-child,99877,44624,disease,pediatric collagenous gastritis,MONDO,38291,15111,disease,gastroesophageal disease,MONDO
+disease_disease,parent-child,99878,44626,disease,female infertility due to oocyte meiotic arrest,MONDO,39086,18444,disease,female infertility due to fertilization defect,MONDO
+disease_disease,parent-child,99879,44627,disease,acute macular neuroretinopathy,MONDO,36260,5283,disease,retinal disease,MONDO
+disease_disease,parent-child,27673,44628,disease,six2-related frontonasal dysplasia,MONDO,38283,16643,disease,frontonasal dysplasia,MONDO
+disease_disease,parent-child,99880,44629,disease,congenital amyoplasia,MONDO,39125,15225,disease,arthrogryposis syndrome,MONDO
+disease_disease,parent-child,99881,44631,disease,early-onset familial noncirrhotic portal hypertension,MONDO,35565,5154,disease,liver disease,MONDO
+disease_disease,parent-child,99882,44632,disease,extracranial carotid artery aneurysm,MONDO,38002,19063,disease,vascular anomaly,MONDO
+disease_disease,parent-child,99883,44633,disease,idiopathic pleuroparenchymal fibroelastosis,MONDO,38435,2429,disease,idiopathic interstitial pneumonia,MONDO
+disease_disease,parent-child,30727,44634,disease,retinitis pigmentosa-hearing loss-premature aging-short stature-facial dysmorphism syndrome,MONDO,38375,20240,disease,syndromic retinitis pigmentosa,MONDO
+disease_disease,parent-child,30727,44634,disease,retinitis pigmentosa-hearing loss-premature aging-short stature-facial dysmorphism syndrome,MONDO,36673,19589,disease,syndromic genetic deafness,MONDO
+disease_disease,parent-child,30727,44634,disease,retinitis pigmentosa-hearing loss-premature aging-short stature-facial dysmorphism syndrome,MONDO,38251,15329,disease,malformation syndrome with short stature,MONDO
+disease_disease,parent-child,30727,44634,disease,retinitis pigmentosa-hearing loss-premature aging-short stature-facial dysmorphism syndrome,MONDO,38118,43007,disease,genetic multiple congenital anomalies/dysmorphic syndrome-variable intellectual disability syndrome,MONDO
+disease_disease,parent-child,99884,44635,disease,diaph1-related sensorineural hearing loss-thrombocytopenia syndrome,MONDO,35746,9332,disease,congenital hematological disorder,MONDO
+disease_disease,parent-child,99884,44635,disease,diaph1-related sensorineural hearing loss-thrombocytopenia syndrome,MONDO,36673,19589,disease,syndromic genetic deafness,MONDO
+disease_disease,parent-child,99884,44635,disease,diaph1-related sensorineural hearing loss-thrombocytopenia syndrome,MONDO,38329,18795,disease,syndromic constitutional thrombocytopenia,MONDO
+disease_disease,parent-child,27706,44637,disease,infantile-onset generalized dyskinesia with orofacial involvement,MONDO,38254,15990,disease,"focal, segmental or multifocal dystonia",MONDO
+disease_disease,parent-child,94956,44638,disease,hypopharynx squamous cell carcinoma,MONDO,37514,5216,disease,hypopharyngeal carcinoma,MONDO
+disease_disease,parent-child,94956,44638,disease,hypopharynx squamous cell carcinoma,MONDO,39836,536,disease,pharyngeal squamous cell carcinoma,MONDO
+disease_disease,parent-child,32701,44641,disease,9q33.3q34.11 microdeletion syndrome,MONDO,35512,2320,disease,congenital nervous system disorder,MONDO
+disease_disease,parent-child,32701,44641,disease,9q33.3q34.11 microdeletion syndrome,MONDO,35464,19117,disease,genetic nervous system disorder,MONDO
+disease_disease,parent-child,32701,44641,disease,9q33.3q34.11 microdeletion syndrome,MONDO,38149,19285,disease,syndromic nail anomaly,MONDO
+disease_disease,parent-child,32701,44641,disease,9q33.3q34.11 microdeletion syndrome,MONDO,35496,15159,disease,multiple congenital anomalies/dysmorphic syndrome-intellectual disability,MONDO
+disease_disease,parent-child,32701,44641,disease,9q33.3q34.11 microdeletion syndrome,MONDO,35641,5027,disease,epilepsy,MONDO
+disease_disease,parent-child,32701,44641,disease,9q33.3q34.11 microdeletion syndrome,MONDO,39102,16908,disease,partial monosomy of the long arm of chromosome 9,MONDO
+disease_disease,parent-child,32701,44641,disease,9q33.3q34.11 microdeletion syndrome,MONDO,38330,19712,disease,patellar dysostosis,MONDO
+disease_disease,parent-child,32701,44641,disease,9q33.3q34.11 microdeletion syndrome,MONDO,35498,43005,disease,genetic multiple congenital anomalies/dysmorphic syndrome,MONDO
+disease_disease,parent-child,32701,44641,disease,9q33.3q34.11 microdeletion syndrome,MONDO,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,32701,44641,disease,9q33.3q34.11 microdeletion syndrome,MONDO,38385,20274,disease,onycho-patellar syndrome with eye involvement,MONDO
+disease_disease,parent-child,99885,44642,disease,c11orf73-related autosomal recessive hypomyelinating leukodystrophy,MONDO,30008,13722_17333,disease,hypomyelinating leukodystrophy with or without oligondontia and/or hypogonadism,MONDO_grouped
+disease_disease,parent-child,99885,44642,disease,c11orf73-related autosomal recessive hypomyelinating leukodystrophy,MONDO,38450,18609,disease,syndromic hereditary optic neuropathy,MONDO
+disease_disease,parent-child,99885,44642,disease,c11orf73-related autosomal recessive hypomyelinating leukodystrophy,MONDO,35907,4884,disease,eye degenerative disease,MONDO
+disease_disease,parent-child,32682,44643,disease,congenital labioscrotal agenesis-cerebellar malformation-corneal dystrophy-facial dysmorphism syndrome,MONDO,38137,20215,disease,syndromic corneal dystrophy,MONDO
+disease_disease,parent-child,32682,44643,disease,congenital labioscrotal agenesis-cerebellar malformation-corneal dystrophy-facial dysmorphism syndrome,MONDO,35496,15159,disease,multiple congenital anomalies/dysmorphic syndrome-intellectual disability,MONDO
+disease_disease,parent-child,32682,44643,disease,congenital labioscrotal agenesis-cerebellar malformation-corneal dystrophy-facial dysmorphism syndrome,MONDO,38540,17118,disease,syndrome with a cerebellar malformation as major feature,MONDO
+disease_disease,parent-child,32682,44643,disease,congenital labioscrotal agenesis-cerebellar malformation-corneal dystrophy-facial dysmorphism syndrome,MONDO,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,32682,44643,disease,congenital labioscrotal agenesis-cerebellar malformation-corneal dystrophy-facial dysmorphism syndrome,MONDO,38106,15620,disease,syndromic urogenital tract malformation,MONDO
+disease_disease,parent-child,99886,44644,disease,congenital agenesis of the scrotum,MONDO,37741,15933_15932_15619_15934,disease,non-syndromic urogenital tract malformation,MONDO_grouped
+disease_disease,parent-child,99887,44645,disease,familial monosomy 7 syndrome,MONDO,28813,18881,disease,myelodysplastic syndrome,MONDO
+disease_disease,parent-child,28546,44646,disease,early-onset progressive diffuse brain atrophy-microcephaly-muscle weakness-optic atrophy syndrome,MONDO,35512,2320,disease,congenital nervous system disorder,MONDO
+disease_disease,parent-child,28546,44646,disease,early-onset progressive diffuse brain atrophy-microcephaly-muscle weakness-optic atrophy syndrome,MONDO,38450,18609,disease,syndromic hereditary optic neuropathy,MONDO
+disease_disease,parent-child,28546,44646,disease,early-onset progressive diffuse brain atrophy-microcephaly-muscle weakness-optic atrophy syndrome,MONDO,35496,15159,disease,multiple congenital anomalies/dysmorphic syndrome-intellectual disability,MONDO
+disease_disease,parent-child,28546,44646,disease,early-onset progressive diffuse brain atrophy-microcephaly-muscle weakness-optic atrophy syndrome,MONDO,35498,43005,disease,genetic multiple congenital anomalies/dysmorphic syndrome,MONDO
+disease_disease,parent-child,28546,44646,disease,early-onset progressive diffuse brain atrophy-microcephaly-muscle weakness-optic atrophy syndrome,MONDO,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,28546,44646,disease,early-onset progressive diffuse brain atrophy-microcephaly-muscle weakness-optic atrophy syndrome,MONDO,35480,24237,disease,inherited neurodegenerative disorder,MONDO
+disease_disease,parent-child,28546,44646,disease,early-onset progressive diffuse brain atrophy-microcephaly-muscle weakness-optic atrophy syndrome,MONDO,35907,4884,disease,eye degenerative disease,MONDO
+disease_disease,parent-child,99888,44647,disease,kyphosis-lateral tongue atrophy-myofibrillar myopathy syndrome,MONDO,27762,12277_14993_33620_12215_13061_14922_11076_12130_12289_18943_30927,disease,myofibrillar myopathy,MONDO_grouped
+disease_disease,parent-child,27773,44648,disease,kyphoscoliosis-lateral tongue atrophy-hereditary spastic paraplegia syndrome,MONDO,27668,18416_18423_14975_14827_14702_18417_18418_18419_18421_18422_18644_15089_15091_15090_18420,disease,complex spastic paraplegia,MONDO_grouped
+disease_disease,parent-child,99889,44649,disease,omphalocele-diaphragmatic hernia-cardiovascular anomalies-radial ray defect syndrome,MONDO,38110,17432,disease,syndrome with limb reduction defects,MONDO
+disease_disease,parent-child,99889,44649,disease,omphalocele-diaphragmatic hernia-cardiovascular anomalies-radial ray defect syndrome,MONDO,38259,15880,disease,syndromic diaphragmatic or thoracic malformation,MONDO
+disease_disease,parent-child,99889,44649,disease,omphalocele-diaphragmatic hernia-cardiovascular anomalies-radial ray defect syndrome,MONDO,35669,5267,disease,heart disease,MONDO
+disease_disease,parent-child,99889,44649,disease,omphalocele-diaphragmatic hernia-cardiovascular anomalies-radial ray defect syndrome,MONDO,38258,15216,disease,syndromic diaphragmatic or abdominal wall malformation,MONDO
+disease_disease,parent-child,99889,44649,disease,omphalocele-diaphragmatic hernia-cardiovascular anomalies-radial ray defect syndrome,MONDO,35599,18454,disease,dysostosis of genetic origin,MONDO
+disease_disease,parent-child,99889,44649,disease,omphalocele-diaphragmatic hernia-cardiovascular anomalies-radial ray defect syndrome,MONDO,38118,43007,disease,genetic multiple congenital anomalies/dysmorphic syndrome-variable intellectual disability syndrome,MONDO
+disease_disease,parent-child,27801,44651,disease,early-onset progressive encephalopathy-spastic ataxia-distal spinal muscular atrophy syndrome,MONDO,38499,20044_20046_15244_20047,disease,autosomal recessive cerebellar ataxia,MONDO_grouped
+disease_disease,parent-child,27801,44651,disease,early-onset progressive encephalopathy-spastic ataxia-distal spinal muscular atrophy syndrome,MONDO,38575,22687_4742,disease,cerebellar degeneration,MONDO_grouped
+disease_disease,parent-child,27801,44651,disease,early-onset progressive encephalopathy-spastic ataxia-distal spinal muscular atrophy syndrome,MONDO,29074,13674_54764_12444_14290_10476_24457_54763_18307,disease,neurodegeneration with brain iron accumulation,MONDO_grouped
+disease_disease,parent-child,27801,44651,disease,early-onset progressive encephalopathy-spastic ataxia-distal spinal muscular atrophy syndrome,MONDO,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,27801,44651,disease,early-onset progressive encephalopathy-spastic ataxia-distal spinal muscular atrophy syndrome,MONDO,38919,15363,disease,autosomal recessive distal hereditary motor neuropathy,MONDO
+disease_disease,parent-child,33279,44652,disease,optic atrophy-peripheral neuropathy-developmental delay syndrome,MONDO,35512,2320,disease,congenital nervous system disorder,MONDO
+disease_disease,parent-child,33279,44652,disease,optic atrophy-peripheral neuropathy-developmental delay syndrome,MONDO,35455,20127,disease,genetic peripheral neuropathy,MONDO
+disease_disease,parent-child,33279,44652,disease,optic atrophy-peripheral neuropathy-developmental delay syndrome,MONDO,38565,16327,disease,mitochondrial disease with hypertrophic cardiomyopathy,MONDO
+disease_disease,parent-child,33279,44652,disease,optic atrophy-peripheral neuropathy-developmental delay syndrome,MONDO,38450,18609,disease,syndromic hereditary optic neuropathy,MONDO
+disease_disease,parent-child,33279,44652,disease,optic atrophy-peripheral neuropathy-developmental delay syndrome,MONDO,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,33279,44652,disease,optic atrophy-peripheral neuropathy-developmental delay syndrome,MONDO,38825,16803,disease,unspecified inborn mitochondrial disorder,MONDO
+disease_disease,parent-child,39041,44655,disease,c12orf65-related combined oxidative phosphorylation defect,MONDO,35512,2320,disease,congenital nervous system disorder,MONDO
+disease_disease,parent-child,39041,44655,disease,c12orf65-related combined oxidative phosphorylation defect,MONDO,35505,19058,disease,neurometabolic disease,MONDO
+disease_disease,parent-child,39041,44655,disease,c12orf65-related combined oxidative phosphorylation defect,MONDO,38450,18609,disease,syndromic hereditary optic neuropathy,MONDO
+disease_disease,parent-child,39041,44655,disease,c12orf65-related combined oxidative phosphorylation defect,MONDO,35859,18157,disease,mitochondrial disorder due to a defect in mitochondrial protein synthesis,MONDO
+disease_disease,parent-child,39041,44655,disease,c12orf65-related combined oxidative phosphorylation defect,MONDO,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,99890,44656,disease,epidermolytic nevus,MONDO,38185,17266,disease,keratinopathic ichthyosis,MONDO
+disease_disease,parent-child,99891,44657,disease,MME-related autosomal dominant Charcot Marie Tooth disease type 2,MONDO,27530,14866_12012_33850_11890_11687_12014_13758_11569_13753_10550_12640_11903_8961_14154_10877_10699_32728_7790_11527_14665_11633_12231_13644_11066_11091_11916_14735_14467_11085_11889_12096_11570_11894_10949_36484_14733_14117_14012_10549_10551_14736_11113_7311_11534_11901_10995_13338_14208_14726_13212_7307_14074_12250_11902_14566_14511_10479_7309_10689_11475_14836_54833_11674_13959_11909_7308_11675_19011_18993_15626_18995_18994_18778_44640,disease,Charcot-Marie-Tooth disease,MONDO_grouped
+disease_disease,parent-child,29620,44660,disease,menstrual cycle-dependent periodic fever,MONDO,35509,16072_15860,disease,anomaly of puberty or/and menstrual cycle,MONDO_grouped
+disease_disease,parent-child,31176,10962_7758_14622_19272_6588_18865_17667_17673_17672_44663,disease,palmoplantar keratoderma,MONDO_grouped,35813,29001,disease,chemically-induced disorder,MONDO
+disease_disease,parent-child,99892,44675,disease,LRP5-related primary osteoporosis,MONDO,38245,19704,disease,primary bone dysplasia with decreased bone density,MONDO
+disease_disease,parent-child,99893,44682,disease,MYBPC1-related autosomal recessive non-lethal arthrogryposis multiplex congenita syndrome,MONDO,27504,32778_8823_100218_60486_15168,disease,arthrogryposis multiplex congenita,MONDO_grouped
+disease_disease,parent-child,99894,44683,disease,limbic encephalitis with neurexin-3 antibodies,MONDO,39174,15589_15594_15590,disease,paraneoplastic limbic encephalitis,MONDO_grouped
+disease_disease,parent-child,83809,44684,disease,tuberculous meningitis,MONDO,35554,3619_1173,disease,salpingitis,MONDO_grouped
+disease_disease,parent-child,83809,44684,disease,tuberculous meningitis,MONDO,35878,6670,disease,bacterial meningitis,MONDO
+disease_disease,parent-child,39837,44685,disease,autoimmune/inflammatory optic neuropathy,MONDO,35823,5328,disease,eye disease,MONDO
+disease_disease,parent-child,99895,44687,disease,chronic relapsing inflammatory optic neuropathy,MONDO,39837,44685,disease,autoimmune/inflammatory optic neuropathy,MONDO
+disease_disease,parent-child,99896,44688,disease,isolated optic neuritis,MONDO,39837,44685,disease,autoimmune/inflammatory optic neuropathy,MONDO
+disease_disease,parent-child,99897,44689,disease,recurrent idiopathic neuroretinitis,MONDO,39837,44685,disease,autoimmune/inflammatory optic neuropathy,MONDO
+disease_disease,parent-child,99898,44690,disease,optic perineuritis,MONDO,39837,44685,disease,autoimmune/inflammatory optic neuropathy,MONDO
+disease_disease,parent-child,30113,44696,disease,early-onset progressive encephalopathy-hearing loss-pons hypoplasia-brain atrophy syndrome,MONDO,35496,15159,disease,multiple congenital anomalies/dysmorphic syndrome-intellectual disability,MONDO
+disease_disease,parent-child,30113,44696,disease,early-onset progressive encephalopathy-hearing loss-pons hypoplasia-brain atrophy syndrome,MONDO,37897,15220,disease,syndrome with a central nervous system malformation as major feature,MONDO
+disease_disease,parent-child,30113,44696,disease,early-onset progressive encephalopathy-hearing loss-pons hypoplasia-brain atrophy syndrome,MONDO,35498,43005,disease,genetic multiple congenital anomalies/dysmorphic syndrome,MONDO
+disease_disease,parent-child,30113,44696,disease,early-onset progressive encephalopathy-hearing loss-pons hypoplasia-brain atrophy syndrome,MONDO,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,30113,44696,disease,early-onset progressive encephalopathy-hearing loss-pons hypoplasia-brain atrophy syndrome,MONDO,36673,19589,disease,syndromic genetic deafness,MONDO
+disease_disease,parent-child,39033,44699,disease,SIN3A-related intellectual disability syndrome,MONDO,35512,2320,disease,congenital nervous system disorder,MONDO
+disease_disease,parent-child,39033,44699,disease,SIN3A-related intellectual disability syndrome,MONDO,35496,15159,disease,multiple congenital anomalies/dysmorphic syndrome-intellectual disability,MONDO
+disease_disease,parent-child,39033,44699,disease,SIN3A-related intellectual disability syndrome,MONDO,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,32771,44700,disease,SIN3A-related intellectual disability syndrome due to a point mutation,MONDO,39033,44699,disease,SIN3A-related intellectual disability syndrome,MONDO
+disease_disease,parent-child,30027,44701,disease,childhood-onset motor and cognitive regression syndrome with extrapyramidal movement disorder,MONDO,38229,17662,disease,miscellaneous movement disorder due to genetic neurodegenerative disease,MONDO
+disease_disease,parent-child,30027,44701,disease,childhood-onset motor and cognitive regression syndrome with extrapyramidal movement disorder,MONDO,35496,15159,disease,multiple congenital anomalies/dysmorphic syndrome-intellectual disability,MONDO
+disease_disease,parent-child,30027,44701,disease,childhood-onset motor and cognitive regression syndrome with extrapyramidal movement disorder,MONDO,38540,17118,disease,syndrome with a cerebellar malformation as major feature,MONDO
+disease_disease,parent-child,30027,44701,disease,childhood-onset motor and cognitive regression syndrome with extrapyramidal movement disorder,MONDO,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,28750,44702,disease,X-linked external auditory canal atresia-dilated internal auditory canal-facial dysmorphism syndrome,MONDO,38547,20768,disease,X-linked deafness,MONDO
+disease_disease,parent-child,28750,44702,disease,X-linked external auditory canal atresia-dilated internal auditory canal-facial dysmorphism syndrome,MONDO,35450,18562,disease,genetic otorhinolaryngological malformation,MONDO
+disease_disease,parent-child,28750,44702,disease,X-linked external auditory canal atresia-dilated internal auditory canal-facial dysmorphism syndrome,MONDO,36673,19589,disease,syndromic genetic deafness,MONDO
+disease_disease,parent-child,35718,44704,disease,oropharynx squamous cell carcinoma,MONDO,39667,44926,disease,oropharyngeal carcinoma,MONDO
+disease_disease,parent-child,35718,44704,disease,oropharynx squamous cell carcinoma,MONDO,39836,536,disease,pharyngeal squamous cell carcinoma,MONDO
+disease_disease,parent-child,36466,44705,disease,paranasal sinus squamous cell carcinoma,MONDO,29375,10150_4958_5096_6082_500_514,disease,squamous cell carcinoma,MONDO_grouped
+disease_disease,parent-child,36466,44705,disease,paranasal sinus squamous cell carcinoma,MONDO,36364,380,disease,paranasal sinus carcinoma,MONDO
+disease_disease,parent-child,99899,44709,disease,cochleovestibular dysplasia,MONDO,39172,15604,disease,middle ear anomaly,MONDO
+disease_disease,parent-child,37649,44710,disease,lip and oral cavity squamous cell carcinoma,MONDO,39838,23644,disease,lip and oral cavity carcinoma,MONDO
+disease_disease,parent-child,37649,44710,disease,lip and oral cavity squamous cell carcinoma,MONDO,35748,24623_18751,disease,otorhinolaryngologic disease,MONDO_grouped
+disease_disease,parent-child,30636,44714,disease,mitochondrial myopathy-cerebellar ataxia-pigmentary retinopathy syndrome,MONDO,35512,2320,disease,congenital nervous system disorder,MONDO
+disease_disease,parent-child,30636,44714,disease,mitochondrial myopathy-cerebellar ataxia-pigmentary retinopathy syndrome,MONDO,38158,100309,disease,hereditary ataxia,MONDO
+disease_disease,parent-child,30636,44714,disease,mitochondrial myopathy-cerebellar ataxia-pigmentary retinopathy syndrome,MONDO,35860,9637,disease,inborn mitochondrial myopathy,MONDO
+disease_disease,parent-child,30636,44714,disease,mitochondrial myopathy-cerebellar ataxia-pigmentary retinopathy syndrome,MONDO,38825,16803,disease,unspecified inborn mitochondrial disorder,MONDO
+disease_disease,parent-child,99900,44715,disease,metopic ridging-ptosis-facial dysmorphism syndrome,MONDO,36667,20158,disease,eyelids malposition disorder,MONDO
+disease_disease,parent-child,99900,44715,disease,metopic ridging-ptosis-facial dysmorphism syndrome,MONDO,38233,15338,disease,syndromic craniosynostosis,MONDO
+disease_disease,parent-child,99900,44715,disease,metopic ridging-ptosis-facial dysmorphism syndrome,MONDO,38118,43007,disease,genetic multiple congenital anomalies/dysmorphic syndrome-variable intellectual disability syndrome,MONDO
+disease_disease,parent-child,99901,44717,disease,4q25 proximal deletion syndrome,MONDO,39036,16903,disease,partial deletion of the long arm of chromosome 4,MONDO
+disease_disease,parent-child,99901,44717,disease,4q25 proximal deletion syndrome,MONDO,38118,43007,disease,genetic multiple congenital anomalies/dysmorphic syndrome-variable intellectual disability syndrome,MONDO
+disease_disease,parent-child,31815,44718,disease,alkaline ceramidase 3 deficiency,MONDO,38416,19046,disease,leukodystrophy,MONDO
+disease_disease,parent-child,83788,6545_44719,disease,erythema multiforme,MONDO_grouped,39146,17396,disease,toxic dermatosis,MONDO
+disease_disease,parent-child,32643,44720,disease,cerebellar ataxia with neuropathy and bilateral vestibular areflexia syndrome,MONDO,38499,20044_20046_15244_20047,disease,autosomal recessive cerebellar ataxia,MONDO_grouped
+disease_disease,parent-child,32643,44720,disease,cerebellar ataxia with neuropathy and bilateral vestibular areflexia syndrome,MONDO,35748,24623_18751,disease,otorhinolaryngologic disease,MONDO_grouped
+disease_disease,parent-child,32643,44720,disease,cerebellar ataxia with neuropathy and bilateral vestibular areflexia syndrome,MONDO,38688,16136,disease,cerebellar ataxia with peripheral neuropathy,MONDO
+disease_disease,parent-child,27266,44721,disease,severe combined immunodeficiency due to LAT deficiency,MONDO,38804,44200,disease,T-B+ severe combined immunodeficiency,MONDO
+disease_disease,parent-child,28809,44724_9787_12435_9611_44723_9610_17359,disease,3-methylglutaconic aciduria,MONDO_grouped,35505,19058,disease,neurometabolic disease,MONDO
+disease_disease,parent-child,28809,44724_9787_12435_9611_44723_9610_17359,disease,3-methylglutaconic aciduria,MONDO_grouped,35662,19213,disease,cerebral organic aciduria,MONDO
+disease_disease,parent-child,28809,44724_9787_12435_9611_44723_9610_17359,disease,3-methylglutaconic aciduria,MONDO_grouped,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,28809,44724_9787_12435_9611_44723_9610_17359,disease,3-methylglutaconic aciduria,MONDO_grouped,38661,16399,disease,amino acid or protein metabolism disease with epilepsy,MONDO
+disease_disease,parent-child,28871,44725,disease,combined immunodeficiency due to GINS1 deficiency,MONDO,35459,15707,disease,DNA repair defect other than combined T-cell and B-cell immunodeficiencies,MONDO
+disease_disease,parent-child,28326,44726,disease,psychomotor regression-oculomotor apraxia-movement disorder-nephropathy syndrome,MONDO,38507,17764,disease,disorder of zinc metabolism,MONDO
+disease_disease,parent-child,28326,44726,disease,psychomotor regression-oculomotor apraxia-movement disorder-nephropathy syndrome,MONDO,38530,15962,disease,inherited renal tubular disease,MONDO
+disease_disease,parent-child,28326,44726,disease,psychomotor regression-oculomotor apraxia-movement disorder-nephropathy syndrome,MONDO,35480,24237,disease,inherited neurodegenerative disorder,MONDO
+disease_disease,parent-child,99902,44727,disease,pancreatic carcinoma with mixed differentiation,MONDO,39839,6182,disease,digestive system mixed adenoneuroendocrine carcinoma,MONDO
+disease_disease,parent-child,99902,44727,disease,pancreatic carcinoma with mixed differentiation,MONDO,37448,5192,disease,exocrine pancreatic carcinoma,MONDO
+disease_disease,parent-child,33076,44737,disease,autosomal recessive complex spastic paraplegia due to kennedy pathway dysfunction,MONDO,38568,18120_18118_18119_18117,disease,"disorder of phospholipids, sphingolipids and fatty acids biosynthesis",MONDO_grouped
+disease_disease,parent-child,33076,44737,disease,autosomal recessive complex spastic paraplegia due to kennedy pathway dysfunction,MONDO,38043,15905,disease,syndromic dyslipidemia,MONDO
+disease_disease,parent-child,33076,44737,disease,autosomal recessive complex spastic paraplegia due to kennedy pathway dysfunction,MONDO,27668,18416_18423_14975_14827_14702_18417_18418_18419_18421_18422_18644_15089_15091_15090_18420,disease,complex spastic paraplegia,MONDO_grouped
+disease_disease,parent-child,33076,44737,disease,autosomal recessive complex spastic paraplegia due to kennedy pathway dysfunction,MONDO,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,30722,44738,disease,Gabriele de Vries syndrome,MONDO,35512,2320,disease,congenital nervous system disorder,MONDO
+disease_disease,parent-child,30722,44738,disease,Gabriele de Vries syndrome,MONDO,35496,15159,disease,multiple congenital anomalies/dysmorphic syndrome-intellectual disability,MONDO
+disease_disease,parent-child,30722,44738,disease,Gabriele de Vries syndrome,MONDO,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,99903,44739,disease,Stevens-Johnson syndrome/toxic epidermal necrolysis overlap syndrome,MONDO,32299,19810,disease,toxic epidermal necrolysis,MONDO
+disease_disease,parent-child,37974,44740,disease,salivary gland squamous cell carcinoma,MONDO,36993,521,disease,salivary gland carcinoma,MONDO
+disease_disease,parent-child,37974,44740,disease,salivary gland squamous cell carcinoma,MONDO,39840,17167,disease,malignant epithelial tumor of salivary glands,MONDO
+disease_disease,parent-child,37974,44740,disease,salivary gland squamous cell carcinoma,MONDO,29375,10150_4958_5096_6082_500_514,disease,squamous cell carcinoma,MONDO_grouped
+disease_disease,parent-child,38946,20702_44742,disease,epidermolytic ichthyosis,MONDO_grouped,27513,11026_11218_14011_33091_11680_14009_9441_15018_12847_11485_33092_9439_14010_13495_9443_17265,disease,autosomal recessive congenital ichthyosis,MONDO_grouped
+disease_disease,parent-child,37581,44743,disease,major salivary gland cancer,MONDO,39651,21368,disease,neoplasm of major salivary gland,MONDO
+disease_disease,parent-child,37581,44743,disease,major salivary gland cancer,MONDO,35704,4669,disease,salivary gland cancer,MONDO
+disease_disease,parent-child,39009,44744,disease,prekallikrein deficiency,MONDO,35765,1531,disease,blood coagulation disease,MONDO
+disease_disease,parent-child,39822,44745,disease,nervous system injury,MONDO,37710,21178,disease,injury,MONDO
+disease_disease,parent-child,39822,44745,disease,nervous system injury,MONDO,36478,5071,disease,nervous system disorder,MONDO
+disease_disease,parent-child,39767,44746,disease,zoonotic bacterial infection,MONDO,39841,25481,disease,zoonosis,MONDO
+disease_disease,parent-child,39767,44746,disease,zoonotic bacterial infection,MONDO,35584,5113_5550_5108,disease,infectious disease,MONDO_grouped
+disease_disease,parent-child,99904,44747,disease,human anaplasmosis,MONDO,37695,25303,disease,anaplasmosis,MONDO
+disease_disease,parent-child,99905,44748,disease,anaplasmosis in cattle,MONDO,36777,5583,disease,non-human animal disease,MONDO
+disease_disease,parent-child,99905,44748,disease,anaplasmosis in cattle,MONDO,37695,25303,disease,anaplasmosis,MONDO
+disease_disease,parent-child,38794,44749,disease,X-linked congenital stationary night blindness,MONDO,38790,425,disease,X-linked disease,MONDO
+disease_disease,parent-child,37859,44750,disease,lassa virus infectious disease,MONDO,35560,5650,disease,Arenaviridae infectious disease,MONDO
+disease_disease,parent-child,39126,44751,disease,chronic diarrheal disease,MONDO,33594,1673,disease,diarrheal disease,MONDO
+disease_disease,parent-child,99906,44753,disease,lumbar spinal stenosis,MONDO,35603,44965,disease,abdominal and pelvic region disorder,MONDO
+disease_disease,parent-child,99906,44753,disease,lumbar spinal stenosis,MONDO,33637,5965,disease,spinal stenosis,MONDO
+disease_disease,parent-child,38734,44764,disease,benign choroid plexus neoplasm,MONDO,36780,16717,disease,choroid plexus neoplasm,MONDO
+disease_disease,parent-child,38734,44764,disease,benign choroid plexus neoplasm,MONDO,36598,21451,disease,benign neoplasm of brain,MONDO
+disease_disease,parent-child,38734,44764,disease,benign choroid plexus neoplasm,MONDO,36594,20676,disease,disease of central nervous system or retinal vasculature,MONDO
+disease_disease,parent-child,38734,44764,disease,benign choroid plexus neoplasm,MONDO,36474,629,disease,cardiovascular organ benign neoplasm,MONDO
+disease_disease,parent-child,38734,44764,disease,benign choroid plexus neoplasm,MONDO,36259,43218,disease,neurovascular disease,MONDO
+disease_disease,parent-child,38734,44764,disease,benign choroid plexus neoplasm,MONDO,36908,24296,disease,vascular neoplasm,MONDO
+disease_disease,parent-child,39495,44765,disease,steroid-resistant nephrotic syndrome,MONDO,36604,5377,disease,nephrotic syndrome,MONDO
+disease_disease,parent-child,99907,44767,disease,childhood adrenal gland pheochromocytoma,MONDO,36701,21079,disease,childhood neoplasm,MONDO
+disease_disease,parent-child,99907,44767,disease,childhood adrenal gland pheochromocytoma,MONDO,37919,4974,disease,adrenal gland pheochromocytoma,MONDO
+disease_disease,parent-child,99908,44768,disease,vagus nerve paraganglioma,MONDO,39640,6239,disease,head and neck paraganglioma,MONDO
+disease_disease,parent-child,99908,44768,disease,vagus nerve paraganglioma,MONDO,39842,1608,disease,vagus nerve neoplasm,MONDO
+disease_disease,parent-child,99908,44768,disease,vagus nerve paraganglioma,MONDO,39639,21052,disease,parasympathetic paraganglioma,MONDO
+disease_disease,parent-child,32866,44778_19478,disease,nodular lymphocyte predominant Hodgkin lymphoma,MONDO_grouped,33077,4952,disease,Hodgkins lymphoma,MONDO
+disease_disease,parent-child,94861,44781,disease,nephrotic syndrome of childhood - steroid sensitive,MONDO,39495,44765,disease,steroid-resistant nephrotic syndrome,MONDO
+disease_disease,parent-child,38084,44782,disease,esophageal ulcer,MONDO,37429,43839,disease,ulcer disease,MONDO
+disease_disease,parent-child,38084,44782,disease,esophageal ulcer,MONDO,35993,3749,disease,esophageal disease,MONDO
+disease_disease,parent-child,99909,44783,disease,solid papillary breast carcinoma,MONDO,39843,3532,disease,breast papillary carcinoma,MONDO
+disease_disease,parent-child,95027,44784,disease,myxoma,MONDO,35933,44335,disease,benign soft tissue neoplasm,MONDO
+disease_disease,parent-child,99910,44785,disease,desmoplastic melanoma,MONDO,37215,6427,disease,spindle cell melanoma,MONDO
+disease_disease,parent-child,99910,44785,disease,desmoplastic melanoma,MONDO,36905,20663,disease,malignant spindle cell neoplasm,MONDO
+disease_disease,parent-child,99910,44785,disease,desmoplastic melanoma,MONDO,33653,5105_5012,disease,melanoma,MONDO_grouped
+disease_disease,parent-child,99911,44786,disease,solid pseudopapillary neoplasm of the pancreas,MONDO,37449,2116,disease,malignant exocrine pancreas neoplasm,MONDO
+disease_disease,parent-child,36866,44787,disease,nasal cavity and paranasal sinus squamous cell carcinoma,MONDO,29375,10150_4958_5096_6082_500_514,disease,squamous cell carcinoma,MONDO_grouped
+disease_disease,parent-child,36866,44787,disease,nasal cavity and paranasal sinus squamous cell carcinoma,MONDO,35619,56819,disease,nasal cavity and paranasal sinus carcinoma,MONDO
+disease_disease,parent-child,99912,44788,disease,perihilar intrahepatic cholangiocarcinoma,MONDO,37053,3210,disease,intrahepatic cholangiocarcinoma,MONDO
+disease_disease,parent-child,37129,44789,disease,digital papillary eccrine carcinoma,MONDO,35679,44967,disease,limb disorder,MONDO
+disease_disease,parent-child,37129,44789,disease,digital papillary eccrine carcinoma,MONDO,39844,3531,disease,papillary eccrine carcinoma,MONDO
+disease_disease,parent-child,99913,44791,disease,combined hepatocellular carcinoma and cholangiocarcinoma,MONDO,39502,18536,disease,adenocarcinoma of gallbladder and extrahepatic biliary tract,MONDO
+disease_disease,parent-child,31200,44792,disease,large congenital melanocytic nevus,MONDO,38033,15950,disease,inherited skin tumor,MONDO
+disease_disease,parent-child,31200,44792,disease,large congenital melanocytic nevus,MONDO,37936,5073_44794,disease,melanocytic nevus,MONDO_grouped
+disease_disease,parent-child,39845,44793,disease,spitz nevus,MONDO,37936,5073_44794,disease,melanocytic nevus,MONDO_grouped
+disease_disease,parent-child,99914,44795,disease,epithelioid cell nevus,MONDO,39845,44793,disease,spitz nevus,MONDO
+disease_disease,parent-child,99915,44796,disease,spindle cell nevus,MONDO,39845,44793,disease,spitz nevus,MONDO
+disease_disease,parent-child,99915,44796,disease,spindle cell nevus,MONDO,35935,20664,disease,spindle cell neoplasm,MONDO
+disease_disease,parent-child,99916,44797_44800,disease,desmoplastic nevus,MONDO_grouped,37936,5073_44794,disease,melanocytic nevus,MONDO_grouped
+disease_disease,parent-child,99916,44797_44800,disease,desmoplastic nevus,MONDO_grouped,39845,44793,disease,spitz nevus,MONDO
+disease_disease,parent-child,27743,7495_7496_13928_13813_12789_10983_14019_14033_14627_3441_44807,disease,dystonia,MONDO_grouped,36976,17663,disease,inherited tremor disorder,MONDO
+disease_disease,parent-child,29702,44871,disease,"dystonia, focal, task-specific",MONDO,35672,477,disease,focal dystonia,MONDO
+disease_disease,parent-child,29702,44871,disease,"dystonia, focal, task-specific",MONDO,27743,7495_7496_13928_13813_12789_10983_14019_14033_14627_3441_44807,disease,dystonia,MONDO_grouped
+disease_disease,parent-child,39698,44872,disease,dysautonomia,MONDO,36136,1292,disease,autonomic nervous system disease,MONDO
+disease_disease,parent-child,39846,44873,disease,childhood myelodysplastic syndrome,MONDO,28813,18881,disease,myelodysplastic syndrome,MONDO
+disease_disease,parent-child,99917,44874,disease,refractory cytopenia of childhood,MONDO,39846,44873,disease,childhood myelodysplastic syndrome,MONDO
+disease_disease,parent-child,99917,44874,disease,refractory cytopenia of childhood,MONDO,37390,4111,disease,refractory hematologic cancer,MONDO
+disease_disease,parent-child,94980,44875,disease,coronary microvascular disease,MONDO,35669,5267,disease,heart disease,MONDO
+disease_disease,parent-child,99918,44876,disease,drug hypersensitivity syndrome,MONDO,35690,2254,disease,syndromic disease,MONDO
+disease_disease,parent-child,99919,44877,disease,paraneoplastic cerebellar degeneration,MONDO,38080,18215,disease,paraneoplastic neurologic syndrome,MONDO
+disease_disease,parent-child,99919,44877,disease,paraneoplastic cerebellar degeneration,MONDO,38575,22687_4742,disease,cerebellar degeneration,MONDO_grouped
+disease_disease,parent-child,37081,44878,disease,adult germ cell tumor,MONDO,37070,5040,disease,germ cell tumor,MONDO
+disease_disease,parent-child,99920,44879,disease,pancreatic mucinous-cystic neoplasm,MONDO,39847,44880,disease,cystic tumor of the pancreas,MONDO
+disease_disease,parent-child,99920,44879,disease,pancreatic mucinous-cystic neoplasm,MONDO,36635,24338,disease,mucinous neoplasm,MONDO
+disease_disease,parent-child,39847,44880,disease,cystic tumor of the pancreas,MONDO,36513,21076,disease,pancreatic exocrine neoplasm,MONDO
+disease_disease,parent-child,35874,44881,disease,hematopoietic and lymphoid cell neoplasm,MONDO,36982,2334,disease,hematopoietic and lymphoid system neoplasm,MONDO
+disease_disease,parent-child,99921,44884,disease,tonsillar lymphoma,MONDO,31676,7650,disease,MALT lymphoma,MONDO
+disease_disease,parent-child,99921,44884,disease,tonsillar lymphoma,MONDO,37569,6998,disease,tonsil cancer,MONDO
+disease_disease,parent-child,99922,44885,disease,tonsillar lipoma,MONDO,39848,21513,disease,benign neoplasm of tonsil,MONDO
+disease_disease,parent-child,99922,44885,disease,tonsillar lipoma,MONDO,35934,5106,disease,lipoma,MONDO
+disease_disease,parent-child,37926,44887,disease,central nervous system non-hodgkin lymphoma,MONDO,35650,15760_18908_15759,disease,non-Hodgkin lymphoma,MONDO_grouped
+disease_disease,parent-child,37926,44887,disease,central nervous system non-hodgkin lymphoma,MONDO,36425,2571,disease,primary central nervous system lymphoma,MONDO
+disease_disease,parent-child,99923,44889,disease,high grade B-cell lymphoma,MONDO,35884,18905_17601_6117_6268_6428,disease,diffuse large B-cell lymphoma,MONDO_grouped
+disease_disease,parent-child,83871,44903,disease,myelofibrosis,MONDO,35470,3225,disease,bone marrow disease,MONDO
+disease_disease,parent-child,37367,44906,disease,bladder urothelial papilloma,MONDO,39849,3822,disease,non-invasive bladder papillary urothelial neoplasm,MONDO
+disease_disease,parent-child,37367,44906,disease,bladder urothelial papilloma,MONDO,36314,384,disease,bladder benign neoplasm,MONDO
+disease_disease,parent-child,37367,44906,disease,bladder urothelial papilloma,MONDO,36566,4041,disease,urothelial papilloma,MONDO
+disease_disease,parent-child,99924,44907,disease,metastatic squamous cell carcinoma,MONDO,37619,24879,disease,metastatic carcinoma,MONDO
+disease_disease,parent-child,99924,44907,disease,metastatic squamous cell carcinoma,MONDO,29375,10150_4958_5096_6082_500_514,disease,squamous cell carcinoma,MONDO_grouped
+disease_disease,parent-child,99925,44912,disease,metastatic malignant neoplasm in the spinal cord,MONDO,39750,24880,disease,metastatic malignant neoplasm,MONDO
+disease_disease,parent-child,99925,44912,disease,metastatic malignant neoplasm in the spinal cord,MONDO,36426,3544,disease,spinal cord cancer,MONDO
+disease_disease,parent-child,99926,44913,disease,metastatic malignant neoplasm in the eye,MONDO,39750,24880,disease,metastatic malignant neoplasm,MONDO
+disease_disease,parent-child,99926,44913,disease,metastatic malignant neoplasm in the eye,MONDO,36675,2236,disease,ocular cancer,MONDO
+disease_disease,parent-child,99927,44915,disease,salivary duct carcinoma,MONDO,36993,521,disease,salivary gland carcinoma,MONDO
+disease_disease,parent-child,99927,44915,disease,salivary duct carcinoma,MONDO,39850,6176,disease,cribriform carcinoma,MONDO
+disease_disease,parent-child,99928,44916,disease,extrarenal rhabdoid tumor,MONDO,33519,2728,disease,rhabdoid tumor,MONDO
+disease_disease,parent-child,99928,44916,disease,extrarenal rhabdoid tumor,MONDO,36710,6517,disease,childhood malignant neoplasm,MONDO
+disease_disease,parent-child,84325,44917,disease,T-lymphoblastic lymphoma,MONDO,35867,873,disease,lymphoblastic lymphoma,MONDO
+disease_disease,parent-child,84325,44917,disease,T-lymphoblastic lymphoma,MONDO,35650,15760_18908_15759,disease,non-Hodgkin lymphoma,MONDO_grouped
+disease_disease,parent-child,84325,44917,disease,T-lymphoblastic lymphoma,MONDO,35866,3538_3537,disease,precursor lymphoblastic lymphoma/leukemia,MONDO_grouped
+disease_disease,parent-child,37783,44919,disease,malignant renal pelvis neoplasm,MONDO,36906,2367,disease,kidney cancer,MONDO
+disease_disease,parent-child,37783,44919,disease,malignant renal pelvis neoplasm,MONDO,37201,3719,disease,renal pelvis neoplasm,MONDO
+disease_disease,parent-child,99929,44921,disease,atypical lymphoproliferative disorder,MONDO,39851,60782,disease,premalignant hematological system disease,MONDO
+disease_disease,parent-child,99929,44921,disease,atypical lymphoproliferative disorder,MONDO,27277,13081_14054_16537,disease,lymphoproliferative syndrome,MONDO_grouped
+disease_disease,parent-child,99930,44923,disease,acute myeloid leukemia with mutated NPM1,MONDO,28520,18874_4643,disease,myeloid leukemia,MONDO_grouped
+disease_disease,parent-child,35705,44925_3212_371,disease,oral/nasal cavity carcinoma,MONDO_grouped,39838,23644,disease,lip and oral cavity carcinoma,MONDO
+disease_disease,parent-child,35705,44925_3212_371,disease,oral/nasal cavity carcinoma,MONDO_grouped,37554,5515,disease,oral cavity cancer,MONDO
+disease_disease,parent-child,35705,44925_3212_371,disease,oral/nasal cavity carcinoma,MONDO_grouped,33640,6181,disease,digestive system carcinoma,MONDO
+disease_disease,parent-child,39667,44926,disease,oropharyngeal carcinoma,MONDO,36678,2038,disease,head and neck carcinoma,MONDO
+disease_disease,parent-child,39667,44926,disease,oropharyngeal carcinoma,MONDO,37552,4608,disease,oropharynx cancer,MONDO
+disease_disease,parent-child,39667,44926,disease,oropharyngeal carcinoma,MONDO,35606,21345,disease,carcinoma of pharynx,MONDO
+disease_disease,parent-child,36539,44937,disease,rectal carcinoma,MONDO,36480,24331,disease,colorectal carcinoma,MONDO
+disease_disease,parent-child,36539,44937,disease,rectal carcinoma,MONDO,35712,24476,disease,epithelial neoplasm of rectum,MONDO
+disease_disease,parent-child,36539,44937,disease,rectal carcinoma,MONDO,36416,6519,disease,rectal cancer,MONDO
+disease_disease,parent-child,99931,44956,disease,paranasal sinus mucoepidermoid carcinoma,MONDO,36364,380,disease,paranasal sinus carcinoma,MONDO
+disease_disease,parent-child,99931,44956,disease,paranasal sinus mucoepidermoid carcinoma,MONDO,35716,3036,disease,mucoepidermoid carcinoma,MONDO
+disease_disease,parent-child,37945,44964,disease,oral cavity mucoepidermoid carcinoma,MONDO,35705,44925_3212_371,disease,oral/nasal cavity carcinoma,MONDO_grouped
+disease_disease,parent-child,37945,44964,disease,oral cavity mucoepidermoid carcinoma,MONDO,35716,3036,disease,mucoepidermoid carcinoma,MONDO
+disease_disease,parent-child,35603,44965,disease,abdominal and pelvic region disorder,MONDO,35796,24505,disease,disorder by anatomical region,MONDO
+disease_disease,parent-child,35679,44967,disease,limb disorder,MONDO,35796,24505,disease,disorder by anatomical region,MONDO
+disease_disease,parent-child,36721,44969,disease,disease of membrane bound organelle,MONDO,37728,21197,disease,disease by cellular component affected,MONDO
+disease_disease,parent-child,37378,44970,disease,mitochondrial disease,MONDO,36721,44969,disease,disease of membrane bound organelle,MONDO
+disease_disease,parent-child,36680,44971,disease,disease of macromolecular complex,MONDO,37728,21197,disease,disease by cellular component affected,MONDO
+disease_disease,parent-child,33206,19122_5749_44972_15927_4806_17363,disease,eosinophilic pneumonia,MONDO_grouped,35519,4805,disease,leukocyte disease,MONDO
+disease_disease,parent-child,37736,44974,disease,disease of supramolecular complex,MONDO,37728,21197,disease,disease by cellular component affected,MONDO
+disease_disease,parent-child,35503,44975,disease,disease of transporter activity,MONDO,39852,21196,disease,disease by molecular activity disrupted,MONDO
+disease_disease,parent-child,35511,44976,disease,disease of catalytic activity,MONDO,39852,21196,disease,disease by molecular activity disrupted,MONDO
+disease_disease,parent-child,38706,44977,disease,disease of receptor activity,MONDO,39852,21196,disease,disease by molecular activity disrupted,MONDO
+disease_disease,parent-child,99932,44978,disease,disease of cell nucleus,MONDO,36721,44969,disease,disease of membrane bound organelle,MONDO
+disease_disease,parent-child,36571,44979,disease,disease by cell type,MONDO,37728,21197,disease,disease by cellular component affected,MONDO
+disease_disease,parent-child,36155,44980,disease,disease of signal transduction,MONDO,37680,21195,disease,disease by cellular process disrupted,MONDO
+disease_disease,parent-child,39853,44981,disease,pseudoallergy,MONDO,37719,605,disease,hypersensitivity reaction disease,MONDO
+disease_disease,parent-child,99933,44982,disease,drug pseudoallergy,MONDO,39853,44981,disease,pseudoallergy,MONDO
+disease_disease,parent-child,37690,44983,disease,benign lipomatous neoplasm,MONDO,35782,654_21581_44334,disease,connective and soft tissue neoplasm,MONDO_grouped
+disease_disease,parent-child,37690,44983,disease,benign lipomatous neoplasm,MONDO,36859,21354,disease,tumor of adipose tissue,MONDO
+disease_disease,parent-child,36375,44984,disease,nasolacrimal duct disease,MONDO,35925,1854,disease,lacrimal apparatus disease,MONDO
+disease_disease,parent-child,35989,44986,disease,lymphoid system disease,MONDO,35762,5046,disease,immune system disease,MONDO
+disease_disease,parent-child,35532,44987,disease,face disease,MONDO,36345,5042,disease,head disease,MONDO
+disease_disease,parent-child,99934,44988,disease,hip region disease,MONDO,35796,24505,disease,disorder by anatomical region,MONDO
+disease_disease,parent-child,36393,44989,disease,foot disease,MONDO,35679,44967,disease,limb disorder,MONDO
+disease_disease,parent-child,36338,44990,disease,hand disease,MONDO,35679,44967,disease,limb disorder,MONDO
+disease_disease,parent-child,37221,44991,disease,upper digestive tract disease,MONDO,35749,4335,disease,digestive system disease,MONDO
+disease_disease,parent-child,36477,44992,disease,mouth mucosa disease,MONDO,35829,6858,disease,mouth disease,MONDO
+disease_disease,parent-child,37666,44993,disease,sympathetic nervous system disease,MONDO,36136,1292,disease,autonomic nervous system disease,MONDO
+disease_disease,parent-child,39638,44995,disease,parasympathetic nervous system disease,MONDO,36136,1292,disease,autonomic nervous system disease,MONDO
+disease_disease,parent-child,37153,44996,disease,cerebral cortex disease,MONDO,35465,5560,disease,brain disease,MONDO
+disease_disease,parent-child,99935,44997,disease,midbrain disease,MONDO,35465,5560,disease,brain disease,MONDO
+disease_disease,parent-child,99936,44998,disease,carpal region disease,MONDO,36338,44990,disease,hand disease,MONDO
+disease_disease,parent-child,36918,44999,disease,scalp disease,MONDO,36345,5042,disease,head disease,MONDO
+disease_disease,parent-child,37256,45001,disease,cardiac ventricle disease,MONDO,35669,5267,disease,heart disease,MONDO
+disease_disease,parent-child,37325,45002,disease,vertebral disease,MONDO,35600,812,disease,vertebral column disease,MONDO
+disease_disease,parent-child,36237,45003,disease,scrotal disease,MONDO,35775,3150,disease,male reproductive system disease,MONDO
+disease_disease,parent-child,36290,45004,disease,skeletal ligament disease,MONDO,35472,5172,disease,skeletal system disease,MONDO
+disease_disease,parent-child,36290,45004,disease,skeletal ligament disease,MONDO,36169,45044,disease,ligament disease,MONDO
+disease_disease,parent-child,39854,45008,disease,cholesterol metabolism disease,MONDO,38837,19256,disease,sterol metabolism disorder,MONDO
+disease_disease,parent-child,39075,45010,disease,glycoprotein metabolism disease,MONDO,35515,19052,disease,inborn errors of metabolism,MONDO
+disease_disease,parent-child,38018,45011,disease,keratinization disease,MONDO,35544,2051,disease,integumentary system disease,MONDO
+disease_disease,parent-child,38018,45011,disease,keratinization disease,MONDO,35447,21147,disease,disorder of development or morphogenesis,MONDO
+disease_disease,parent-child,38519,45012,disease,steroid metabolism disease,MONDO,35457,5066,disease,metabolic disease,MONDO
+disease_disease,parent-child,35637,45013,disease,disease of extraembryonic membrane,MONDO,37621,5917,disease,placenta disease,MONDO
+disease_disease,parent-child,38742,45014,disease,tetrahydrobiopterin metabolic process disease,MONDO,38741,17306,disease,disorder of phenylalanine metabolism,MONDO
+disease_disease,parent-child,38574,45016,disease,cholesterol catabolic process disease,MONDO,39854,45008,disease,cholesterol metabolism disease,MONDO
+disease_disease,parent-child,38775,45017,disease,cholesterol biosynthetic process disease,MONDO,38585,19240,disease,sterol biosynthesis disorder,MONDO
+disease_disease,parent-child,38775,45017,disease,cholesterol biosynthetic process disease,MONDO,39854,45008,disease,cholesterol metabolism disease,MONDO
+disease_disease,parent-child,39016,45018,disease,creatine biosynthetic process disease,MONDO,37601,37871,disease,amino acid metabolism disease,MONDO
+disease_disease,parent-child,36032,45019,disease,lactation disease,MONDO,35835,2657,disease,breast disease,MONDO
+disease_disease,parent-child,36032,45019,disease,lactation disease,MONDO,35447,21147,disease,disorder of development or morphogenesis,MONDO
+disease_disease,parent-child,38767,45020,disease,glycine metabolism disease,MONDO,37601,37871,disease,amino acid metabolism disease,MONDO
+disease_disease,parent-child,35807,45022,disease,disorder of organic acid metabolism,MONDO,35457,5066,disease,metabolic disease,MONDO
+disease_disease,parent-child,99937,45023,disease,acquired adrenogenital syndrome,MONDO,35517,6504,disease,acquired metabolic disease,MONDO
+disease_disease,parent-child,99937,45023,disease,acquired adrenogenital syndrome,MONDO,35510,15898,disease,adrenogenital syndrome,MONDO
+disease_disease,parent-child,37669,45024,disease,cell proliferation disorder,MONDO,35856,1,disease,disease or disorder,MONDO
+disease_disease,parent-child,39776,45028,disease,radiation or chemically induced disorder,MONDO,35856,1,disease,disease or disorder,MONDO
+disease_disease,parent-child,35537,45030,disease,non-infectious diarrheal disease,MONDO,33594,1673,disease,diarrheal disease,MONDO
+disease_disease,parent-child,39824,45031,disease,infectious diarrheal disease,MONDO,33594,1673,disease,diarrheal disease,MONDO
+disease_disease,parent-child,39824,45031,disease,infectious diarrheal disease,MONDO,35564,43424,disease,digestive system infectious disease,MONDO
+disease_disease,parent-child,29691,10036_14808_8964_45032_15170,disease,congenital secretory diarrhea,MONDO_grouped,39855,249,disease,secretory diarrhea,MONDO
+disease_disease,parent-child,35579,45033_2312,disease,opportunistic mycosis,MONDO_grouped,35526,308_256,disease,systemic mycosis,MONDO_grouped
+disease_disease,parent-child,99938,45037,disease,hyalohyphomycosis,MONDO,35579,45033_2312,disease,opportunistic mycosis,MONDO_grouped
+disease_disease,parent-child,95188,302_45038_45039,disease,basidiobolomycosis,MONDO_grouped,35545,254,disease,cutaneous mycosis,MONDO
+disease_disease,parent-child,36038,45043,disease,disease of uterine broad ligament,MONDO,36169,45044,disease,ligament disease,MONDO
+disease_disease,parent-child,36169,45044,disease,ligament disease,MONDO,35750,2081,disease,musculoskeletal system disease,MONDO
+disease_disease,parent-child,36434,45045,disease,selective IgG immunodeficiency,MONDO,36163,1342,disease,dysgammaglobulinemia (disease),MONDO
+disease_disease,parent-child,36156,45046,disease,inherited thyroid metabolism disease,MONDO,36252,3240,disease,thyroid gland disease,MONDO
+disease_disease,parent-child,36156,45046,disease,inherited thyroid metabolism disease,MONDO,35515,19052,disease,inborn errors of metabolism,MONDO
+disease_disease,parent-child,36208,45047,disease,neurosarcoidosis,MONDO,32967,19338,disease,sarcoidosis,MONDO
+disease_disease,parent-child,36208,45047,disease,neurosarcoidosis,MONDO,36478,5071,disease,nervous system disorder,MONDO
+disease_disease,parent-child,36368,45048,disease,toxemia of pregnancy,MONDO,38899,24664,disease,"hypertension, pregnancy-induced",MONDO
+disease_disease,parent-child,36407,45049,disease,hypermature cataract,MONDO,27202,11015_12527_14799_14673_12489_12260_12665_11104_14565_14075_13484_7279_7287_14111_13744_10544_32735_12395_13411_10948_7278_12688_14110_12336_7288_7282_7280_7283_7286_11547_12437_7290_11413_12701_7281_7285_13859_7284_11162_5129_45050_11587_11591_11808_13067_12175,disease,cataract,MONDO_grouped
+disease_disease,parent-child,95679,45051_1749,disease,cortical cataract,MONDO_grouped,27202,11015_12527_14799_14673_12489_12260_12665_11104_14565_14075_13484_7279_7287_14111_13744_10544_32735_12395_13411_10948_7278_12688_14110_12336_7288_7282_7280_7283_7286_11547_12437_7290_11413_12701_7281_7285_13859_7284_11162_5129_45050_11587_11591_11808_13067_12175,disease,cataract,MONDO_grouped
+disease_disease,parent-child,38730,45052,disease,benign osteogenic neoplasm,MONDO,35782,654_21581_44334,disease,connective and soft tissue neoplasm,MONDO_grouped
+disease_disease,parent-child,38730,45052,disease,benign osteogenic neoplasm,MONDO,39856,45053,disease,osteogenic neoplasm,MONDO
+disease_disease,parent-child,39856,45053,disease,osteogenic neoplasm,MONDO,36741,2616,disease,mesenchymal cell neoplasm,MONDO
+disease_disease,parent-child,36869,45054,disease,cancer-related condition,MONDO,37669,45024,disease,cell proliferation disorder,MONDO
+disease_disease,parent-child,37069,45055,disease,glycogen-rich carcinoma,MONDO,36240,4993,disease,carcinoma,MONDO
+disease_disease,parent-child,37537,45056,disease,grade II meningioma,MONDO,33215,16642,disease,meningioma (disease),MONDO
+disease_disease,parent-child,37565,45057,disease,delirium,MONDO,36063,2039,disease,cognitive disorder,MONDO
+disease_disease,parent-child,37901,45058,disease,ACTH-producing pituitary gland neoplasm,MONDO,36510,17611,disease,pituitary tumor,MONDO
+disease_disease,parent-child,39857,45059,disease,cribriform carcinoma of breast,MONDO,37334,4989,disease,breast carcinoma,MONDO
+disease_disease,parent-child,39857,45059,disease,cribriform carcinoma of breast,MONDO,39850,6176,disease,cribriform carcinoma,MONDO
+disease_disease,parent-child,99939,45060,disease,intraductal cribriform breast adenocarcinoma,MONDO,39857,45059,disease,cribriform carcinoma of breast,MONDO
+disease_disease,parent-child,99939,45060,disease,intraductal cribriform breast adenocarcinoma,MONDO,39858,5023,disease,ductal breast carcinoma in situ,MONDO
+disease_disease,parent-child,35729,45063,disease,major salivary gland adenoid cystic carcinoma,MONDO,39859,3175,disease,salivary gland adenoid cystic carcinoma,MONDO
+disease_disease,parent-child,35729,45063,disease,major salivary gland adenoid cystic carcinoma,MONDO,37597,6284,disease,major salivary gland carcinoma,MONDO
+disease_disease,parent-child,99940,45068,disease,minor salivary gland adenoid cystic carcinoma,MONDO,39860,6304,disease,minor salivary gland adenocarcinoma,MONDO
+disease_disease,parent-child,99940,45068,disease,minor salivary gland adenoid cystic carcinoma,MONDO,39859,3175,disease,salivary gland adenoid cystic carcinoma,MONDO
+disease_disease,parent-child,37965,45069,disease,minor salivary gland carcinoma,MONDO,36993,521,disease,salivary gland carcinoma,MONDO
+disease_disease,parent-child,37965,45069,disease,minor salivary gland carcinoma,MONDO,39861,21316,disease,malignant tumor of minor salivary gland,MONDO
+disease_disease,parent-child,36072,45070,disease,digestive system melanoma,MONDO,35728,6320,disease,non-cutaneous melanoma,MONDO
+disease_disease,parent-child,36072,45070,disease,digestive system melanoma,MONDO,36001,2516,disease,digestive system cancer,MONDO
+disease_disease,parent-child,36072,45070,disease,digestive system melanoma,MONDO,36506,21069,disease,malignant endocrine neoplasm,MONDO
+disease_disease,parent-child,38067,45072,disease,ectopic hormone secretion syndrome associated with neoplasia,MONDO,35468,21058,disease,neoplastic syndrome,MONDO
+disease_disease,parent-child,29012,49221,disease,"myopia 26, X-linked, female-limited",MONDO,28206,14411_11300_14982_14183_12021_12045_8053_12995_13604_13508_32941_12154_9713_14177_1384_12227_12228_12229_12230_12388_12389_12469_12932_13603,disease,myopia,MONDO_grouped
+disease_disease,parent-child,27356,54551_54550,disease,"avascular necrosis of femoral head, primary",MONDO_grouped,32914,12126,disease,familial avascular necrosis of femoral head,MONDO
+disease_disease,parent-child,27356,54551_54550,disease,"avascular necrosis of femoral head, primary",MONDO_grouped,38155,22800,disease,collagenopathy type 2 alpha 1,MONDO
+disease_disease,parent-child,29449,54573,disease,Lopes-Maciel-Rodan syndrome,MONDO,35690,2254,disease,syndromic disease,MONDO
+disease_disease,parent-child,31267,54591,disease,Stankiewicz-Isidor syndrome,MONDO,35690,2254,disease,syndromic disease,MONDO
+disease_disease,parent-child,31063,54601_54665,disease,pituitary adenoma,MONDO_grouped,38119,17824,disease,familial isolated pituitary adenoma,MONDO
+disease_disease,parent-child,31112,54636,disease,Skraban-Deardorff syndrome,MONDO,35690,2254,disease,syndromic disease,MONDO
+disease_disease,parent-child,31112,54636,disease,Skraban-Deardorff syndrome,MONDO,35496,15159,disease,multiple congenital anomalies/dysmorphic syndrome-intellectual disability,MONDO
+disease_disease,parent-child,30705,54695,disease,"myopathy, centronuclear, 6, with fiber-type disproportion",MONDO,29888,8048_15705_18947,disease,centronuclear myopathy,MONDO_grouped
+disease_disease,parent-child,31644,54697,disease,immunodeficiency 11b with atopic dermatitis,MONDO,27227,33541_14280_13500_14278_10296_33542_32723_14597_14727_8856_54696_32599_20849_32763_30858_30013_10504_14453_12426_10386_32803_14491_13427_14222_14981_13953_21094_30898_30973_30981,disease,immunodeficiency,MONDO_grouped
+disease_disease,parent-child,31734,54743,disease,polycystic liver disease 3 with or without kidney cysts,MONDO,38423,447,disease,autosomal dominant polycystic liver disease,MONDO
+disease_disease,parent-child,29752,54750_60670,disease,"amyotrophic lateral sclerosis, susceptibility to",MONDO_grouped,38139,5144,disease,familial amyotrophic lateral sclerosis,MONDO
+disease_disease,parent-child,29802,54754,disease,"encephalopathy, acute, infection-induced (herpes-specific), susceptibility to, 8",MONDO,38950,166,disease,"encephalopathy, acute, infection-induced",MONDO
+disease_disease,parent-child,28443,54794,disease,"hydrocephalus, congenital, 3, with brain anomalies",MONDO,33484,16349,disease,congenital hydrocephalus,MONDO
+disease_disease,parent-child,28822,54813,disease,"ehlers-danlos syndrome, classic-like, 2",MONDO,35458,6025,disease,autosomal recessive disease,MONDO
+disease_disease,parent-child,28822,54813,disease,"ehlers-danlos syndrome, classic-like, 2",MONDO,30606,7842_20066_20521_20522,disease,Ehlers-Danlos syndrome,MONDO_grouped
+disease_disease,parent-child,28822,54813,disease,"ehlers-danlos syndrome, classic-like, 2",MONDO,35438,23603,disease,hereditary connective tissue disorder,MONDO
+disease_disease,parent-child,28822,54813,disease,"ehlers-danlos syndrome, classic-like, 2",MONDO,38245,19704,disease,primary bone dysplasia with decreased bone density,MONDO
+disease_disease,parent-child,27530,14866_12012_33850_11890_11687_12014_13758_11569_13753_10550_12640_11903_8961_14154_10877_10699_32728_7790_11527_14665_11633_12231_13644_11066_11091_11916_14735_14467_11085_11889_12096_11570_11894_10949_36484_14733_14117_14012_10549_10551_14736_11113_7311_11534_11901_10995_13338_14208_14726_13212_7307_14074_12250_11902_14566_14511_10479_7309_10689_11475_14836_54833_11674_13959_11909_7308_11675_19011_18993_15626_18995_18994_18778_44640,disease,Charcot-Marie-Tooth disease,MONDO_grouped,35655,426,disease,autosomal dominant disease,MONDO
+disease_disease,parent-child,28454,7270_12900_54838_12306,disease,mo,MONDO_grouped,38191,24573,disease,familial hypertrophic cardiomyopathy,MONDO
+disease_disease,parent-child,29544,54842,disease,polycystic kidney disease 6 with or without polycystic liver disease,MONDO,28262,33281_8263_33004_13131_9889_4691_20642,disease,polycystic kidney disease,MONDO_grouped
+disease_disease,parent-child,29090,13726_54865,disease,encephalopathy due to mitochondrial and peroxisomal fission defect,MONDO_grouped,35512,2320,disease,congenital nervous system disorder,MONDO
+disease_disease,parent-child,29090,13726_54865,disease,encephalopathy due to mitochondrial and peroxisomal fission defect,MONDO_grouped,38401,16799,disease,mitochondrial oxidative phosphorylation disorder with no known mechanism,MONDO
+disease_disease,parent-child,29090,13726_54865,disease,encephalopathy due to mitochondrial and peroxisomal fission defect,MONDO_grouped,35455,20127,disease,genetic peripheral neuropathy,MONDO
+disease_disease,parent-child,29090,13726_54865,disease,encephalopathy due to mitochondrial and peroxisomal fission defect,MONDO_grouped,35505,19058,disease,neurometabolic disease,MONDO
+disease_disease,parent-child,99941,54866,disease,sudden arrhythmia death syndrome,MONDO,29525,7264,disease,sudden cardiac arrest,MONDO
+disease_disease,parent-child,99942,54867,disease,paraomphalocele,MONDO,28769,9264,disease,gastroschisis,MONDO
+disease_disease,parent-child,37758,54868,disease,meconium ileus,MONDO,36849,4567,disease,ileus,MONDO
+disease_disease,parent-child,99943,54869,disease,nondystrophic myotonia,MONDO,38411,16120,disease,myotonic syndrome,MONDO
+disease_disease,parent-child,99944,56796,disease,obstructive nephropathy,MONDO,35764,5240,disease,kidney disease,MONDO
+disease_disease,parent-child,32131,56797,disease,neurodevelopmental disorder with midbrain and hindbrain malformations,MONDO,35464,19117,disease,genetic nervous system disorder,MONDO
+disease_disease,parent-child,32131,56797,disease,neurodevelopmental disorder with midbrain and hindbrain malformations,MONDO,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,36100,56798,disease,disorder of appendix,MONDO,37819,2031,disease,cecal disease,MONDO
+disease_disease,parent-child,36226,56799,disease,synovium disease,MONDO,35750,2081,disease,musculoskeletal system disease,MONDO
+disease_disease,parent-child,36684,56802,disease,synovial bursa disease,MONDO,36226,56799,disease,synovium disease,MONDO
+disease_disease,parent-child,39469,56803,disease,sulfur metabolism disease,MONDO,36583,226,disease,mineral metabolism disease,MONDO
+disease_disease,parent-child,36192,56804,disease,benign neoplasm of peripheral nervous system,MONDO,36840,628,disease,central nervous system organ benign neoplasm,MONDO
+disease_disease,parent-child,36192,56804,disease,benign neoplasm of peripheral nervous system,MONDO,36613,1406,disease,peripheral nervous system neoplasm,MONDO
+disease_disease,parent-child,99945,56805,disease,benign peripheral nerve granular cell tumor,MONDO,37018,3250,disease,benign granular cell tumor,MONDO
+disease_disease,parent-child,37651,56806,disease,non-small cell squamous lung carcinoma,MONDO,37311,5097,disease,squamous cell lung carcinoma,MONDO
+disease_disease,parent-child,37651,56806,disease,non-small cell squamous lung carcinoma,MONDO,33688,5233,disease,non-small cell lung carcinoma (disease),MONDO
+disease_disease,parent-child,99946,56813,disease,hormone-resistant breast carcinoma,MONDO,37334,4989,disease,breast carcinoma,MONDO
+disease_disease,parent-child,99947,56814,disease,hormone-resistant prostate carcinoma,MONDO,35963,5159,disease,prostate carcinoma,MONDO
+disease_disease,parent-child,37138,56815,disease,liver adenosquamous carcinoma,MONDO,37137,6074,disease,adenosquamous carcinoma,MONDO
+disease_disease,parent-child,37138,56815,disease,liver adenosquamous carcinoma,MONDO,37115,18534,disease,squamous cell carcinoma of liver and intrahepatic biliary tract,MONDO
+disease_disease,parent-child,37392,56816,disease,vulvar neuroendocrine carcinoma,MONDO,36294,5215,disease,vulvar carcinoma,MONDO
+disease_disease,parent-child,37392,56816,disease,vulvar neuroendocrine carcinoma,MONDO,35630,2120,disease,neuroendocrine carcinoma,MONDO
+disease_disease,parent-child,99948,56817,disease,rectal adenosquamous carcinoma,MONDO,37374,18515,disease,squamous cell carcinoma of rectum,MONDO
+disease_disease,parent-child,99948,56817,disease,rectal adenosquamous carcinoma,MONDO,37143,6157,disease,colorectal adenosquamous carcinoma,MONDO
+disease_disease,parent-child,99949,56818,disease,skin adenosquamous carcinoma,MONDO,37137,6074,disease,adenosquamous carcinoma,MONDO
+disease_disease,parent-child,99949,56818,disease,skin adenosquamous carcinoma,MONDO,33707,5341_2529_2656_2939_2956_4091,disease,skin carcinoma,MONDO_grouped
+disease_disease,parent-child,35619,56819,disease,nasal cavity and paranasal sinus carcinoma,MONDO,36678,2038,disease,head and neck carcinoma,MONDO
+disease_disease,parent-child,35619,56819,disease,nasal cavity and paranasal sinus carcinoma,MONDO,39862,56820,disease,nasal cavity and paranasal sinus neoplasm,MONDO
+disease_disease,parent-child,39862,56820,disease,nasal cavity and paranasal sinus neoplasm,MONDO,36750,5586,disease,head and neck neoplasm,MONDO
+disease_disease,parent-child,99950,56821,disease,bronchiolitis obliterans organizing pneumonia,MONDO,35552,5249,disease,pneumonia,MONDO
+disease_disease,parent-child,30380,56822_21170,disease,amyotonia congenita,MONDO_grouped,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,28307,60455,disease,X-linked congenital hemolytic anemia,MONDO,38790,425,disease,X-linked disease,MONDO
+disease_disease,parent-child,28307,60455,disease,X-linked congenital hemolytic anemia,MONDO,36268,3689,disease,familial hemolytic anemia,MONDO
+disease_disease,parent-child,28874,60456,disease,"cerebral sclerosis, diffuse, scholz type",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,28232,60457,disease,autoinflammation with arthritis and dyskeratosis,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,29941,60490,disease,"neurodevelopmental disorder with microcephaly, hypotonia, and variable brain anomalies",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,31932,60491,disease,neurodevelopmental disorder with involuntary movements,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,27598,60496,disease,"neurodevelopmental disorder with hypotonia, neuropathy, and deafness",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,29533,60502,disease,"neurodevelopmental disorder with progressive microcephaly, spasticity, and brain anomalies",MONDO,35498,43005,disease,genetic multiple congenital anomalies/dysmorphic syndrome,MONDO
+disease_disease,parent-child,29533,60502,disease,"neurodevelopmental disorder with progressive microcephaly, spasticity, and brain anomalies",MONDO,35496,15159,disease,multiple congenital anomalies/dysmorphic syndrome-intellectual disability,MONDO
+disease_disease,parent-child,29533,60502,disease,"neurodevelopmental disorder with progressive microcephaly, spasticity, and brain anomalies",MONDO,38450,18609,disease,syndromic hereditary optic neuropathy,MONDO
+disease_disease,parent-child,29799,60507,disease,retinal dystrophy with or without macular staphyloma,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,30788,60510,disease,Cohen-Gibson syndrome,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,27257,60527,disease,maleylacetoacetate isomerase deficiency,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,31465,60532,disease,congenital heart defects and skeletal malformations syndrome,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,30974,60533,disease,"microcephaly, short stature, and limb abnormalities",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,28489,60549,disease,"congenital anomalies of kidney and urinary tract syndrome with or without hearing loss, abnormal ears, or developmental delay",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,28321,60556,disease,"joint laxity, short stature, and myopia",MONDO,35458,6025,disease,autosomal recessive disease,MONDO
+disease_disease,parent-child,28321,60556,disease,"joint laxity, short stature, and myopia",MONDO,35438,23603,disease,hereditary connective tissue disorder,MONDO
+disease_disease,parent-child,28321,60556,disease,"joint laxity, short stature, and myopia",MONDO,36529,19755,disease,developmental defect during embryogenesis,MONDO
+disease_disease,parent-child,28321,60556,disease,"joint laxity, short stature, and myopia",MONDO,38160,19700,disease,primary bone dysplasia with multiple joint dislocations,MONDO
+disease_disease,parent-child,29788,60562,disease,"encephalopathy, neonatal severe, with lactic acidosis and brain abnormalities",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,31516,60564,disease,HELIX syndrome,MONDO,35458,6025,disease,autosomal recessive disease,MONDO
+disease_disease,parent-child,31516,60564,disease,HELIX syndrome,MONDO,38530,15962,disease,inherited renal tubular disease,MONDO
+disease_disease,parent-child,31510,60568,disease,Pilarowski-Bjornsson syndrome,MONDO,35498,43005,disease,genetic multiple congenital anomalies/dysmorphic syndrome,MONDO
+disease_disease,parent-child,31510,60568,disease,Pilarowski-Bjornsson syndrome,MONDO,35655,426,disease,autosomal dominant disease,MONDO
+disease_disease,parent-child,31510,60568,disease,Pilarowski-Bjornsson syndrome,MONDO,35496,15159,disease,multiple congenital anomalies/dysmorphic syndrome-intellectual disability,MONDO
+disease_disease,parent-child,31203,60577,disease,"neurodevelopmental disorder with microcephaly, ataxia, and seizures",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,30507,60578,disease,"neurodevelopmental disorder, mitochondrial, with abnormal movements and lactic acidosis, with or without seizures",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,30629,60582,disease,auditory neuropathy-optic atrophy syndrome,MONDO,35505,19058,disease,neurometabolic disease,MONDO
+disease_disease,parent-child,30629,60582,disease,auditory neuropathy-optic atrophy syndrome,MONDO,38450,18609,disease,syndromic hereditary optic neuropathy,MONDO
+disease_disease,parent-child,30629,60582,disease,auditory neuropathy-optic atrophy syndrome,MONDO,38711,17718,disease,mitochondrial disorder due to a defect in assembly or maturation of the respiratory chain complexes,MONDO
+disease_disease,parent-child,30629,60582,disease,auditory neuropathy-optic atrophy syndrome,MONDO,35458,6025,disease,autosomal recessive disease,MONDO
+disease_disease,parent-child,30629,60582,disease,auditory neuropathy-optic atrophy syndrome,MONDO,36673,19589,disease,syndromic genetic deafness,MONDO
+disease_disease,parent-child,31903,60583,disease,platelet abnormalities with eosinophilia and immune-mediated inflammatory disease,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,27393,60589,disease,"facial palsy, congenital, with ptosis and velopharyngeal dysfunction",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,29295,60591,disease,"immunodeficiency, developmental delay, and hypohomocysteinemia",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,30567,60592,disease,Sweeney-Cox syndrome,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,30567,60592,disease,Sweeney-Cox syndrome,MONDO,35690,2254,disease,syndromic disease,MONDO
+disease_disease,parent-child,99951,60593,disease,actn3 deficiency,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,29119,60596,disease,neurodevelopmental disorder with dysmorphic facies and distal limb anomalies,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,28147,60611,disease,combined immunodeficiency and megaloblastic anemia with or without hyperhomocysteinemia,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,28605,60621,disease,"neurodevelopmental disorder with microcephaly, seizures, and cortical atrophy",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,28215,60622,disease,neurodevelopmental disorder with severe motor impairment and absent language,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,28799,60624,disease,"neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,27371,40500_32824_60724_60627_29140,disease,glycosylphosphatidylinositol biosynthesis defect,MONDO_grouped,35464,19117,disease,genetic nervous system disorder,MONDO
+disease_disease,parent-child,27371,40500_32824_60724_60627_29140,disease,glycosylphosphatidylinositol biosynthesis defect,MONDO_grouped,35496,15159,disease,multiple congenital anomalies/dysmorphic syndrome-intellectual disability,MONDO
+disease_disease,parent-child,27371,40500_32824_60724_60627_29140,disease,glycosylphosphatidylinositol biosynthesis defect,MONDO_grouped,38540,17118,disease,syndrome with a cerebellar malformation as major feature,MONDO
+disease_disease,parent-child,27371,40500_32824_60724_60627_29140,disease,glycosylphosphatidylinositol biosynthesis defect,MONDO_grouped,35498,43005,disease,genetic multiple congenital anomalies/dysmorphic syndrome,MONDO
+disease_disease,parent-child,27371,40500_32824_60724_60627_29140,disease,glycosylphosphatidylinositol biosynthesis defect,MONDO_grouped,35458,6025,disease,autosomal recessive disease,MONDO
+disease_disease,parent-child,30550,60629,disease,"neurodevelopmental disorder with or without hyperkinetic movements and seizures, autosomal recessive",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,29791,60631,disease,Alkuraya-Kucinskas syndrome,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,29791,60631,disease,Alkuraya-Kucinskas syndrome,MONDO,35690,2254,disease,syndromic disease,MONDO
+disease_disease,parent-child,28643,60640,disease,"neurodevelopmental disorder with microcephaly, epilepsy, and brain atrophy",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,28825,60641,disease,neurodevelopmental disorder with or without seizures and gait abnormalities,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,29499,60642,disease,"neurodevelopmental disorder with movement abnormalities, abnormal gait, and autistic features",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,31229,60659,disease,neurodevelopmental disorder with poor language and loss of hand skills,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,27452,14394_13217_32668_12529_32669_44309_12937_13216_13964_12938_12925_7110_14245_12924_60662_32670_44310_12939_15253_11636,disease,Diamond-Blackfan anemia,MONDO_grouped,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,30160,60664,disease,"neurodevelopmental disorder with microcephaly, cataracts, and renal abnormalities",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,31793,60666,disease,"hypotonia, ataxia, developmental delay, and tooth enamel defect syndrome",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,32015,60677,disease,chromosome 1p35 deletion syndrome,MONDO,38949,16883,disease,partial deletion of the short arm of chromosome 1,MONDO
+disease_disease,parent-child,99952,60688,disease,"hyperthyroxinemia, euthyroid, caused by generalized 5-prime-deiodinase deficiency",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,99953,60690,disease,phenytoin toxicity,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,31738,60704,disease,neurodevelopmental disorder with spastic quadriplegia and brain abnormalities with or without seizures,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,29729,60707,disease,Ververi-Brady syndrome,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,29729,60707,disease,Ververi-Brady syndrome,MONDO,35690,2254,disease,syndromic disease,MONDO
+disease_disease,parent-child,29984,60711,disease,Jaberi-Elahi syndrome,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,29984,60711,disease,Jaberi-Elahi syndrome,MONDO,35690,2254,disease,syndromic disease,MONDO
+disease_disease,parent-child,31366,60712,disease,"developmental delay, intellectual disability, obesity, and dysmorphic features",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,30180,60713,disease,"deafness, congenital heart defects, and posterior embryotoxon",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,27511,60715_100252_60714,disease,"tumoral calcinosis, hyperphosphatemic, familial",MONDO_grouped,32506,18891,disease,familial tumoral calcinosis,MONDO
+disease_disease,parent-child,30239,20775_20777_60720,disease,congenital disorder of glycosylation with defective fucosylation,MONDO_grouped,30012,12123_54559_8909_26765_14904_11291_26729_30043_15286_18292_18293_5500_5501,disease,congenital disorder of glycosylation,MONDO_grouped
+disease_disease,parent-child,27410,60764_60732,disease,tetraamelia syndrome,MONDO_grouped,32572,10110,disease,tetraamelia-multiple malformations syndrome,MONDO
+disease_disease,parent-child,29564,60733,disease,humerofemoral hypoplasia with radiotibial ray deficiency,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,30806,60745,disease,intellectual developmental disorder with or without epilepsy or cerebellar ataxia,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,31715,60752,disease,neurodevelopmental disorder with spasticity and poor growth,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,31929,60758,disease,"spinocerebellar ataxia 42, early-onset, severe, with neurodevelopmental deficits",MONDO,27402,13594_13485_14867_12246_11781_11833_33482_33479_14417_8119_14475_8120_10062_7298_11540_11694_11819_12116_7574_8457_12449_33481_13486_7296_11834_14776_14410_8458_14626_10847_11464_10848_12247_11529_11330_12450_13241_11439_32526_12103_33480_12098_16809_561,disease,spinocerebellar ataxia,MONDO_grouped
+disease_disease,parent-child,31363,60759,disease,"neurodevelopmental disorder with regression, abnormal movements, loss of speech, and seizures",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,31805,60760,disease,intellectual developmental disorder with dysmorphic facies and behavioral abnormalities,MONDO,35464,19117,disease,genetic nervous system disorder,MONDO
+disease_disease,parent-child,31805,60760,disease,intellectual developmental disorder with dysmorphic facies and behavioral abnormalities,MONDO,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,28548,60761,disease,neurodevelopmental disorder with epilepsy and hypoplasia of the corpus callosum,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,30593,60763,disease,"intellectual developmental disorder with speech delay, dysmorphic facies, and t-cell abnormalities",MONDO,35464,19117,disease,genetic nervous system disorder,MONDO
+disease_disease,parent-child,30593,60763,disease,"intellectual developmental disorder with speech delay, dysmorphic facies, and t-cell abnormalities",MONDO,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,37362,60765,disease,fibroepithelial polyp,MONDO,37073,5079,disease,polyp,MONDO
+disease_disease,parent-child,38013,60766,disease,anal polyp,MONDO,37951,24292,disease,gastrointestinal polyp,MONDO
+disease_disease,parent-child,38013,60766,disease,anal polyp,MONDO,37988,21398,disease,polyp of rectum,MONDO
+disease_disease,parent-child,38013,60766,disease,anal polyp,MONDO,35995,2519,disease,anus disease,MONDO
+disease_disease,parent-child,99954,60768,disease,gingival fibroepithelial polyp,MONDO,37362,60765,disease,fibroepithelial polyp,MONDO
+disease_disease,parent-child,99954,60768,disease,gingival fibroepithelial polyp,MONDO,39168,3396,disease,epulis,MONDO
+disease_disease,parent-child,99955,60774,disease,vaginal fibroepithelial polyp,MONDO,37362,60765,disease,fibroepithelial polyp,MONDO
+disease_disease,parent-child,99955,60774,disease,vaginal fibroepithelial polyp,MONDO,39863,21394,disease,polyp of vagina,MONDO
+disease_disease,parent-child,99956,60777,disease,cervical fibroepithelial polyp,MONDO,39864,751,disease,cervical polyp (disease),MONDO
+disease_disease,parent-child,99956,60777,disease,cervical fibroepithelial polyp,MONDO,37362,60765,disease,fibroepithelial polyp,MONDO
+disease_disease,parent-child,94859,60778,disease,adult Fanconi syndrome,MONDO,27577,14275_13247_30056_24525_1083,disease,Fanconi renotubular syndrome,MONDO_grouped
+disease_disease,parent-child,39865,60779,disease,acquired Fanconi syndrome,MONDO,27577,14275_13247_30056_24525_1083,disease,Fanconi renotubular syndrome,MONDO_grouped
+disease_disease,parent-child,99957,60781,disease,Preeyasombat-Varavithya syndrome,MONDO,39865,60779,disease,acquired Fanconi syndrome,MONDO
+disease_disease,parent-child,99957,60781,disease,Preeyasombat-Varavithya syndrome,MONDO,35813,29001,disease,chemically-induced disorder,MONDO
+disease_disease,parent-child,39851,60782,disease,premalignant hematological system disease,MONDO,35767,21074,disease,precancerous condition,MONDO
+disease_disease,parent-child,39851,60782,disease,premalignant hematological system disease,MONDO,35760,5570,disease,hematologic disease,MONDO
+disease_disease,parent-child,38823,100000,disease,MED12-related intellectual disability syndrome,MONDO,38443,20119,disease,X-linked syndromic intellectual disability,MONDO
+disease_disease,parent-child,99958,100001,disease,alpha-gal syndrome,MONDO,35845,5271,disease,allergic disease,MONDO
+disease_disease,parent-child,99959,100002,disease,food protein-induced allergic proctocolitis,MONDO,39694,24278,disease,proctocolitis,MONDO
+disease_disease,parent-child,99959,100002,disease,food protein-induced allergic proctocolitis,MONDO,36366,777,disease,gastrointestinal allergy,MONDO
+disease_disease,parent-child,39866,100004,disease,mast cell activation syndrome,MONDO,37680,21195,disease,disease by cellular process disrupted,MONDO
+disease_disease,parent-child,39866,100004,disease,mast cell activation syndrome,MONDO,35519,4805,disease,leukocyte disease,MONDO
+disease_disease,parent-child,99960,100005,disease,primary mast cell activation syndrome,MONDO,39866,100004,disease,mast cell activation syndrome,MONDO
+disease_disease,parent-child,99961,100006,disease,secondary mast cell activation syndrome,MONDO,39866,100004,disease,mast cell activation syndrome,MONDO
+disease_disease,parent-child,99962,100008,disease,food protein-induced enterocolitis syndrome,MONDO,30276,9172,disease,enterocolitis (disease),MONDO
+disease_disease,parent-child,37624,100010,disease,tendinopathy,MONDO,35750,2081,disease,musculoskeletal system disease,MONDO
+disease_disease,parent-child,37624,100010,disease,tendinopathy,MONDO,33025,5854_3900_16663,disease,connective tissue disease,MONDO_grouped
+disease_disease,parent-child,99963,100011,disease,tendinosis,MONDO,37624,100010,disease,tendinopathy,MONDO
+disease_disease,parent-child,39867,100012,disease,paratenonitis,MONDO,35992,4857,disease,tendinitis,MONDO
+disease_disease,parent-child,99964,100013,disease,paratenonitis with tendinosis,MONDO,39867,100012,disease,paratenonitis,MONDO
+disease_disease,parent-child,38483,100014,disease,autoimmune retinopathy,MONDO,35743,2977,disease,autoimmune disease of the nervous system,MONDO
+disease_disease,parent-child,38483,100014,disease,autoimmune retinopathy,MONDO,39159,587,disease,"autoimmune disease of ear, nose and throat",MONDO
+disease_disease,parent-child,38483,100014,disease,autoimmune retinopathy,MONDO,36260,5283,disease,retinal disease,MONDO
+disease_disease,parent-child,99965,100015,disease,adult-onset segmental dystonia,MONDO,38254,15990,disease,"focal, segmental or multifocal dystonia",MONDO
+disease_disease,parent-child,99965,100015,disease,adult-onset segmental dystonia,MONDO,39096,479,disease,segmental dystonia,MONDO
+disease_disease,parent-child,31302,7492_100016,disease,early-onset generalized dystonia,MONDO_grouped,38896,18303_476,disease,generalized dystonia,MONDO_grouped
+disease_disease,parent-child,99966,100019,disease,ECHS1-related paroxysmal dyskinesia,MONDO,29166,12629_7326_15427,disease,paroxysmal dyskinesia,MONDO_grouped
+disease_disease,parent-child,99967,100020,disease,atypical childhood epilepsy with centrotemporal spikes,MONDO,38269,20072,disease,childhood-onset epilepsy syndrome,MONDO
+disease_disease,parent-child,99968,100021,disease,photosensitive occipital lobe epilepsy,MONDO,38269,20072,disease,childhood-onset epilepsy syndrome,MONDO
+disease_disease,parent-child,39225,100022,disease,neonatal/infantile epilepsy syndrome,MONDO,38397,15650,disease,epilepsy syndrome,MONDO
+disease_disease,parent-child,99969,100023_100024,disease,self-limited familial and non-familial neonatal/infantile seizures,MONDO_grouped,39225,100022,disease,neonatal/infantile epilepsy syndrome,MONDO
+disease_disease,parent-child,99970,100025,disease,epilepsy of infancy with migrating focal seizures,MONDO,39225,100022,disease,neonatal/infantile epilepsy syndrome,MONDO
+disease_disease,parent-child,99971,100026,disease,myoclonic encephalopathy in non-progressive disorder,MONDO,39225,100022,disease,neonatal/infantile epilepsy syndrome,MONDO
+disease_disease,parent-child,99972,100027,disease,"febrile seizures plus, genetic epilepsy with febrile seizures plus",MONDO,39225,100022,disease,neonatal/infantile epilepsy syndrome,MONDO
+disease_disease,parent-child,39224,100028,disease,immune epilepsy,MONDO,35641,5027,disease,epilepsy,MONDO
+disease_disease,parent-child,38617,100029,disease,antibody mediated epilepsy,MONDO,39224,100028,disease,immune epilepsy,MONDO
+disease_disease,parent-child,37838,100030,disease,adolescent/adult-onset epilepsy syndrome,MONDO,38397,15650,disease,epilepsy syndrome,MONDO
+disease_disease,parent-child,99973,100031,disease,adolescent/adult onset autosomal dominant epilepsy with auditory features,MONDO,37838,100030,disease,adolescent/adult-onset epilepsy syndrome,MONDO
+disease_disease,parent-child,99973,100031,disease,adolescent/adult onset autosomal dominant epilepsy with auditory features,MONDO,27649,10898,disease,Autosomal dominant epilepsy with auditory features,MONDO
+disease_disease,parent-child,28837,13741_11965_12705_12706_14639_14308_14650_15586_100032,disease,familial temporal lobe epilepsy,MONDO_grouped,37838,100030,disease,adolescent/adult-onset epilepsy syndrome,MONDO
+disease_disease,parent-child,35502,100033,disease,metabolic epilepsy,MONDO,35641,5027,disease,epilepsy,MONDO
+disease_disease,parent-child,99974,100034,disease,cerebral folate deficiency,MONDO,35645,5528,disease,inborn vitamin metabolic disorder,MONDO
+disease_disease,parent-child,99974,100034,disease,cerebral folate deficiency,MONDO,35502,100033,disease,metabolic epilepsy,MONDO
+disease_disease,parent-child,99974,100034,disease,cerebral folate deficiency,MONDO,35464,19117,disease,genetic nervous system disorder,MONDO
+disease_disease,parent-child,99975,100035,disease,structural epilepsy,MONDO,35641,5027,disease,epilepsy,MONDO
+disease_disease,parent-child,38378,100036,disease,variable age onset epilepsy,MONDO,35641,5027,disease,epilepsy,MONDO
+disease_disease,parent-child,35753,100038,disease,complex neurodevelopmental disorder,MONDO,36478,5071,disease,nervous system disorder,MONDO
+disease_disease,parent-child,38814,100039,disease,CDKL5 disorder,MONDO,38443,20119,disease,X-linked syndromic intellectual disability,MONDO
+disease_disease,parent-child,38814,100039,disease,CDKL5 disorder,MONDO,38492,17656,disease,motor stereotypies,MONDO
+disease_disease,parent-child,38814,100039,disease,CDKL5 disorder,MONDO,36976,17663,disease,inherited tremor disorder,MONDO
+disease_disease,parent-child,38814,100039,disease,CDKL5 disorder,MONDO,36353,594,disease,pervasive developmental disorder,MONDO
+disease_disease,parent-child,38814,100039,disease,CDKL5 disorder,MONDO,38796,100148,disease,X-linked complex neurodevelopmental disorder,MONDO
+disease_disease,parent-child,39034,100040,disease,FOXG1 disorder,MONDO,36976,17663,disease,inherited tremor disorder,MONDO
+disease_disease,parent-child,39034,100040,disease,FOXG1 disorder,MONDO,36353,594,disease,pervasive developmental disorder,MONDO
+disease_disease,parent-child,39034,100040,disease,FOXG1 disorder,MONDO,38658,15653,disease,monogenic epilepsy,MONDO
+disease_disease,parent-child,39034,100040,disease,FOXG1 disorder,MONDO,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,99976,100051,disease,idiopathic mast cell activation syndrome,MONDO,39866,100004,disease,mast cell activation syndrome,MONDO
+disease_disease,parent-child,99977,100052,disease,acetazolamide-responsive hereditary episodic ataxia,MONDO,38156,16227,disease,hereditary episodic ataxia,MONDO
+disease_disease,parent-child,39868,100053,disease,anaphylaxis,MONDO,37719,605,disease,hypersensitivity reaction disease,MONDO
+disease_disease,parent-child,99978,100054,disease,idiopathic anaphylaxis,MONDO,39868,100053,disease,anaphylaxis,MONDO
+disease_disease,parent-child,39869,100056,disease,exercise-induced anaphylaxis,MONDO,39868,100053,disease,anaphylaxis,MONDO
+disease_disease,parent-child,99979,100057,disease,food-dependent exercise-induced anaphylaxis,MONDO,39869,100056,disease,exercise-induced anaphylaxis,MONDO
+disease_disease,parent-child,29839,100058_9385,disease,hypervalinemia and hyperleucine-isoleucinemia,MONDO_grouped,38685,19242,disease,inborn disorder of branched-chain amino acid metabolism,MONDO
+disease_disease,parent-child,99980,100059,disease,hypereosinophilia of undetermined significance,MONDO,37613,15691,disease,hypereosinophilic syndrome,MONDO
+disease_disease,parent-child,99981,100061,disease,PRPS1 deficiency disorder,MONDO,35846,5244,disease,peripheral neuropathy,MONDO
+disease_disease,parent-child,28005,10632_33369_33371_10472_14477_32598_10396_32768_33361_13389_14859_14392_33373_32752_32657_14593_32663_14947_13388_14377_32808_14895_30059_13387_32880_33363_32678_13989_33366_10375_13277_33362_14917_14921_14933_14942_30054_14607_14595_14133_33370_14201_32918_14949_32813_14533_14598_10246_33368_15025_14371_54845_14360_13056_13801_14718_14719_32812_32858_30072_14505_14199_14003_14328_15000_33367_33372_15002_12245_30856_32710_32725_33364_33365_14868_29138_32822_12812_32895_14625_34106_33374_100079_14916_14647_100062_25353,disease,developmental and epileptic encephalopathy,MONDO_grouped,39018,15922,disease,channelopathy with epilepsy,MONDO
+disease_disease,parent-child,28005,10632_33369_33371_10472_14477_32598_10396_32768_33361_13389_14859_14392_33373_32752_32657_14593_32663_14947_13388_14377_32808_14895_30059_13387_32880_33363_32678_13989_33366_10375_13277_33362_14917_14921_14933_14942_30054_14607_14595_14133_33370_14201_32918_14949_32813_14533_14598_10246_33368_15025_14371_54845_14360_13056_13801_14718_14719_32812_32858_30072_14505_14199_14003_14328_15000_33367_33372_15002_12245_30856_32710_32725_33364_33365_14868_29138_32822_12812_32895_14625_34106_33374_100079_14916_14647_100062_25353,disease,developmental and epileptic encephalopathy,MONDO_grouped,35753,100038,disease,complex neurodevelopmental disorder,MONDO
+disease_disease,parent-child,28005,10632_33369_33371_10472_14477_32598_10396_32768_33361_13389_14859_14392_33373_32752_32657_14593_32663_14947_13388_14377_32808_14895_30059_13387_32880_33363_32678_13989_33366_10375_13277_33362_14917_14921_14933_14942_30054_14607_14595_14133_33370_14201_32918_14949_32813_14533_14598_10246_33368_15025_14371_54845_14360_13056_13801_14718_14719_32812_32858_30072_14505_14199_14003_14328_15000_33367_33372_15002_12245_30856_32710_32725_33364_33365_14868_29138_32822_12812_32895_14625_34106_33374_100079_14916_14647_100062_25353,disease,developmental and epileptic encephalopathy,MONDO_grouped,36976,17663,disease,inherited tremor disorder,MONDO
+disease_disease,parent-child,28005,10632_33369_33371_10472_14477_32598_10396_32768_33361_13389_14859_14392_33373_32752_32657_14593_32663_14947_13388_14377_32808_14895_30059_13387_32880_33363_32678_13989_33366_10375_13277_33362_14917_14921_14933_14942_30054_14607_14595_14133_33370_14201_32918_14949_32813_14533_14598_10246_33368_15025_14371_54845_14360_13056_13801_14718_14719_32812_32858_30072_14505_14199_14003_14328_15000_33367_33372_15002_12245_30856_32710_32725_33364_33365_14868_29138_32822_12812_32895_14625_34106_33374_100079_14916_14647_100062_25353,disease,developmental and epileptic encephalopathy,MONDO_grouped,39225,100022,disease,neonatal/infantile epilepsy syndrome,MONDO
+disease_disease,parent-child,28005,10632_33369_33371_10472_14477_32598_10396_32768_33361_13389_14859_14392_33373_32752_32657_14593_32663_14947_13388_14377_32808_14895_30059_13387_32880_33363_32678_13989_33366_10375_13277_33362_14917_14921_14933_14942_30054_14607_14595_14133_33370_14201_32918_14949_32813_14533_14598_10246_33368_15025_14371_54845_14360_13056_13801_14718_14719_32812_32858_30072_14505_14199_14003_14328_15000_33367_33372_15002_12245_30856_32710_32725_33364_33365_14868_29138_32822_12812_32895_14625_34106_33374_100079_14916_14647_100062_25353,disease,developmental and epileptic encephalopathy,MONDO_grouped,38869,5579,disease,"epilepsy, idiopathic generalized",MONDO
+disease_disease,parent-child,99982,100063,disease,Pericytoma with t(7;12),MONDO,36842,2604,disease,pericytic neoplasm,MONDO
+disease_disease,parent-child,38927,100064,disease,tyrosine hydroxylase deficiency,MONDO,35505,19058,disease,neurometabolic disease,MONDO
+disease_disease,parent-child,38927,100064,disease,tyrosine hydroxylase deficiency,MONDO,38812,19219,disease,inborn disorder of neurotransmitter metabolism and transport,MONDO
+disease_disease,parent-child,99983,100065,disease,TH-deficient infantile parkinsonism and motor delay,MONDO,38927,100064,disease,tyrosine hydroxylase deficiency,MONDO
+disease_disease,parent-child,99984,100066,disease,TH-deficient progressive infantile encephalopathy,MONDO,38927,100064,disease,tyrosine hydroxylase deficiency,MONDO
+disease_disease,parent-child,99985,100068,disease,SLC10A7-CDG,MONDO,35854,5381,disease,bone disease,MONDO
+disease_disease,parent-child,99985,100068,disease,SLC10A7-CDG,MONDO,35438,23603,disease,hereditary connective tissue disorder,MONDO
+disease_disease,parent-child,99985,100068,disease,SLC10A7-CDG,MONDO,30012,12123_54559_8909_26765_14904_11291_26729_30043_15286_18292_18293_5500_5501,disease,congenital disorder of glycosylation,MONDO_grouped
+disease_disease,parent-child,99986,100069,disease,hearing impairment and infertile male syndrome,MONDO,36673,19589,disease,syndromic genetic deafness,MONDO
+disease_disease,parent-child,37065,100070,disease,neuroendocrine disease,MONDO,36478,5071,disease,nervous system disorder,MONDO
+disease_disease,parent-child,37065,100070,disease,neuroendocrine disease,MONDO,35744,5151,disease,endocrine system disease,MONDO
+disease_disease,parent-child,99987,100071,disease,cardiocutaneous syndrome,MONDO,35690,2254,disease,syndromic disease,MONDO
+disease_disease,parent-child,99988,100072,disease,"neonatal diabetes, congenital sensorineural hearing loss and congenital cataracts",MONDO,36673,19589,disease,syndromic genetic deafness,MONDO
+disease_disease,parent-child,99989,100073,disease,methicillin-resistant staphylococcus aureus infectious disease,MONDO,37549,5545,disease,staphylococcus aureus infection,MONDO
+disease_disease,parent-child,99990,100074,disease,norovirus infectious disease,MONDO,39762,5687,disease,Caliciviridae infectious disease,MONDO
+disease_disease,parent-child,99991,100075,disease,jaw fracture,MONDO,37730,5315,disease,bone fracture,MONDO
+disease_disease,parent-child,38876,100080,disease,cardioectodermal syndrome,MONDO,35690,2254,disease,syndromic disease,MONDO
+disease_disease,parent-child,27933,8187_2050_5618_5451_5371_100081_5383_1942_1098_3265_11924_12384,disease,anxiety disorder,MONDO_grouped,36478,5071,disease,nervous system disorder,MONDO
+disease_disease,parent-child,27420,100083,disease,hereditary thrombocytopenia and hematological cancer predisposition syndrome associated with RUNX1,MONDO,39870,11071,disease,hereditary thrombocytopenia and hematologic cancer predisposition syndrome,MONDO
+disease_disease,parent-child,38387,100084,disease,alpha-actinopathy,MONDO,39235,16139,disease,qualitative or quantitative protein defects in neuromuscular diseases,MONDO
+disease_disease,parent-child,38387,100084,disease,alpha-actinopathy,MONDO,38380,2921_19952_18701,disease,congenital myopathy,MONDO_grouped
+disease_disease,parent-child,99992,100085,disease,cancer of long bone of upper limb,MONDO,35920,24311,disease,cancer affecting bone of limb skeleton,MONDO
+disease_disease,parent-child,37757,100086,disease,perinatal disease,MONDO,35856,1,disease,disease or disorder,MONDO
+disease_disease,parent-child,38820,100089,disease,GATA1-Related X-Linked Cytopenia,MONDO,35760,5570,disease,hematologic disease,MONDO
+disease_disease,parent-child,38433,100091,disease,inherited pseudoxanthoma elasticum,MONDO,39264,24308,disease,pseudoxanthoma elasticum (inherited or acquired),MONDO
+disease_disease,parent-child,27407,100092_100093,disease,"myoclonus, familial",MONDO_grouped,29656,11506_19448_17704_13981,disease,familial myoclonic epilepsy,MONDO_grouped
+disease_disease,parent-child,99993,100094,disease,cannabinoid hyperemesis syndrome,MONDO,35690,2254,disease,syndromic disease,MONDO
+disease_disease,parent-child,99993,100094,disease,cannabinoid hyperemesis syndrome,MONDO,36075,21668,disease,disorder involving pain,MONDO
+disease_disease,parent-child,28349,100095,disease,"neurodegeneration, childhood-onset, stress-induced, with variable ataxia and seizures",MONDO,35458,6025,disease,autosomal recessive disease,MONDO
+disease_disease,parent-child,28349,100095,disease,"neurodegeneration, childhood-onset, stress-induced, with variable ataxia and seizures",MONDO,35480,24237,disease,inherited neurodegenerative disorder,MONDO
+disease_disease,parent-child,39873,100096,disease,COVID-19,MONDO,37686,20753,disease,Orthocoronavirinae infectious disease,MONDO
+disease_disease,parent-child,39873,100096,disease,COVID-19,MONDO,39871,100318,disease,COVID-19 or sequela,MONDO
+disease_disease,parent-child,38897,100100,disease,SELENON-related myopathy,MONDO,38380,2921_19952_18701,disease,congenital myopathy,MONDO_grouped
+disease_disease,parent-child,28072,100105,disease,brain small vessel disease 3,MONDO,38427,20496,disease,familial porencephaly,MONDO
+disease_disease,parent-child,99994,100106,disease,neonatal epileptic encephalopathy,MONDO,38869,5579,disease,"epilepsy, idiopathic generalized",MONDO
+disease_disease,parent-child,99995,100107,disease,non-neonatal early infantile epileptic encephalopathy,MONDO,28005,10632_33369_33371_10472_14477_32598_10396_32768_33361_13389_14859_14392_33373_32752_32657_14593_32663_14947_13388_14377_32808_14895_30059_13387_32880_33363_32678_13989_33366_10375_13277_33362_14917_14921_14933_14942_30054_14607_14595_14133_33370_14201_32918_14949_32813_14533_14598_10246_33368_15025_14371_54845_14360_13056_13801_14718_14719_32812_32858_30072_14505_14199_14003_14328_15000_33367_33372_15002_12245_30856_32710_32725_33364_33365_14868_29138_32822_12812_32895_14625_34106_33374_100079_14916_14647_100062_25353,disease,developmental and epileptic encephalopathy,MONDO_grouped
+disease_disease,parent-child,38967,100108,disease,TPM3-related myopathy,MONDO,39192,17303,disease,qualitative or quantitative defects of tropomyosin,MONDO
+disease_disease,parent-child,38967,100108,disease,TPM3-related myopathy,MONDO,38380,2921_19952_18701,disease,congenital myopathy,MONDO_grouped
+disease_disease,parent-child,99996,100110,disease,adenovirus renal infection,MONDO,35764,5240,disease,kidney disease,MONDO
+disease_disease,parent-child,99996,100110,disease,adenovirus renal infection,MONDO,36305,43479,disease,adenoviridae infectious disease,MONDO
+disease_disease,parent-child,99997,100112,disease,ACBD5 deficiency,MONDO,38738,19233,disease,peroxisomal beta-oxidation disorder,MONDO
+disease_disease,parent-child,99998,100113,disease,hearing loss with skin disease,MONDO,38136,17666_17670_20093_20096_18250,disease,diffuse palmoplantar keratoderma,MONDO_grouped
+disease_disease,parent-child,99999,100115,disease,acute flaccid myelitis,MONDO,39147,2565,disease,myelitis,MONDO
+disease_disease,parent-child,100000,100116,disease,Middle East respiratory syndrome,MONDO,35553,5087,disease,respiratory system disease,MONDO
+disease_disease,parent-child,100000,100116,disease,Middle East respiratory syndrome,MONDO,37686,20753,disease,Orthocoronavirinae infectious disease,MONDO
+disease_disease,parent-child,35561,100120,disease,vector-borne disease,MONDO,35584,5113_5550_5108,disease,infectious disease,MONDO_grouped
+disease_disease,parent-child,39056,100121,disease,"SCN4A-related myopathy, autosomal recessive",MONDO,35458,6025,disease,autosomal recessive disease,MONDO
+disease_disease,parent-child,39056,100121,disease,"SCN4A-related myopathy, autosomal recessive",MONDO,38380,2921_19952_18701,disease,congenital myopathy,MONDO_grouped
+disease_disease,parent-child,38822,100124,disease,NAA10-related syndrome,MONDO,38443,20119,disease,X-linked syndromic intellectual disability,MONDO
+disease_disease,parent-child,100001,100125,disease,hallucinogen-persisting perception disorder,MONDO,35802,24417,disease,perceptual disorders,MONDO
+disease_disease,parent-child,38593,100126,disease,P5CS deficiency,MONDO,38727,17356,disease,inborn disorder of ornithine metabolism,MONDO
+disease_disease,parent-child,38593,100126,disease,P5CS deficiency,MONDO,39536,17355,disease,inborn disorder of proline metabolism,MONDO
+disease_disease,parent-child,100002,100128,disease,coinfection,MONDO,35584,5113_5550_5108,disease,infectious disease,MONDO_grouped
+disease_disease,parent-child,29658,100129,disease,intracranial arachoid cyst,MONDO,38459,8813,disease,arachnoid cyst,MONDO
+disease_disease,parent-child,33063,100130,disease,adult acute respiratory distress syndrome,MONDO,39872,6502,disease,acute respiratory distress syndrome,MONDO
+disease_disease,parent-child,38762,100131,disease,pediatric acute respiratory distress syndrome,MONDO,39872,6502,disease,acute respiratory distress syndrome,MONDO
+disease_disease,parent-child,100003,100132,disease,intrahepatic bile duct adenosquamous carcinoma,MONDO,37941,3549,disease,adenosquamous bile duct carcinoma,MONDO
+disease_disease,parent-child,100003,100132,disease,intrahepatic bile duct adenosquamous carcinoma,MONDO,37007,1487,disease,intrahepatic bile duct cancer,MONDO
+disease_disease,parent-child,32774,100133,disease,mitochondrial complex I deficiency,MONDO,38595,66,disease,mitochondrial complex deficiency,MONDO
+disease_disease,parent-child,32774,100133,disease,mitochondrial complex I deficiency,MONDO,36680,44971,disease,disease of macromolecular complex,MONDO
+disease_disease,parent-child,39775,100134,disease,"mitochondrial complex I deficiency, mitochondrial type",MONDO,32774,100133,disease,mitochondrial complex I deficiency,MONDO
+disease_disease,parent-child,84256,100135,disease,Dravet syndrome,MONDO,28005,10632_33369_33371_10472_14477_32598_10396_32768_33361_13389_14859_14392_33373_32752_32657_14593_32663_14947_13388_14377_32808_14895_30059_13387_32880_33363_32678_13989_33366_10375_13277_33362_14917_14921_14933_14942_30054_14607_14595_14133_33370_14201_32918_14949_32813_14533_14598_10246_33368_15025_14371_54845_14360_13056_13801_14718_14719_32812_32858_30072_14505_14199_14003_14328_15000_33367_33372_15002_12245_30856_32710_32725_33364_33365_14868_29138_32822_12812_32895_14625_34106_33374_100079_14916_14647_100062_25353,disease,developmental and epileptic encephalopathy,MONDO_grouped
+disease_disease,parent-child,35460,100137,disease,telomere syndrome,MONDO,38281,19303,disease,premature aging syndrome,MONDO
+disease_disease,parent-child,100004,100138,disease,X-linked recessive mitochondrial myopathy,MONDO,35512,2320,disease,congenital nervous system disorder,MONDO
+disease_disease,parent-child,100004,100138,disease,X-linked recessive mitochondrial myopathy,MONDO,35464,19117,disease,genetic nervous system disorder,MONDO
+disease_disease,parent-child,100004,100138,disease,X-linked recessive mitochondrial myopathy,MONDO,35889,20605,disease,X-linked recessive disease,MONDO
+disease_disease,parent-child,100004,100138,disease,X-linked recessive mitochondrial myopathy,MONDO,35799,19056,disease,neuromuscular disease,MONDO
+disease_disease,parent-child,100004,100138,disease,X-linked recessive mitochondrial myopathy,MONDO,35860,9637,disease,inborn mitochondrial myopathy,MONDO
+disease_disease,parent-child,100005,100144,disease,Uner Tan Syndrome,MONDO,35458,6025,disease,autosomal recessive disease,MONDO
+disease_disease,parent-child,100005,100144,disease,Uner Tan Syndrome,MONDO,38570,17114_15915,disease,cerebellar malformation,MONDO_grouped
+disease_disease,parent-child,100005,100144,disease,Uner Tan Syndrome,MONDO,35464,19117,disease,genetic nervous system disorder,MONDO
+disease_disease,parent-child,38805,100146,disease,ATP6AP2-related disorder,MONDO,38443,20119,disease,X-linked syndromic intellectual disability,MONDO
+disease_disease,parent-child,39006,100147,disease,SATB2 associated disorder,MONDO,35445,508,disease,syndromic intellectual disability,MONDO
+disease_disease,parent-child,38796,100148,disease,X-linked complex neurodevelopmental disorder,MONDO,35464,19117,disease,genetic nervous system disorder,MONDO
+disease_disease,parent-child,38796,100148,disease,X-linked complex neurodevelopmental disorder,MONDO,38790,425,disease,X-linked disease,MONDO
+disease_disease,parent-child,38796,100148,disease,X-linked complex neurodevelopmental disorder,MONDO,35753,100038,disease,complex neurodevelopmental disorder,MONDO
+disease_disease,parent-child,38199,100150,disease,RYR1-related myopathy,MONDO,38380,2921_19952_18701,disease,congenital myopathy,MONDO_grouped
+disease_disease,parent-child,27421,100151_9066_18467,disease,nephropathic cystinosis,MONDO_grouped,35458,6025,disease,autosomal recessive disease,MONDO
+disease_disease,parent-child,27421,100151_9066_18467,disease,nephropathic cystinosis,MONDO_grouped,32469,16239,disease,cystinosis,MONDO
+disease_disease,parent-child,38833,100152,disease,DKC1-related disorder,MONDO,33552,15780,disease,dyskeratosis congenita,MONDO
+disease_disease,parent-child,27327,100157_100156_9853,disease,Imerslund-Grasbeck syndrome,MONDO_grouped,35458,6025,disease,autosomal recessive disease,MONDO
+disease_disease,parent-child,100006,100160,disease,alcoholic ketoacidosis,MONDO,33592,6022,disease,acidosis disorder,MONDO
+disease_disease,parent-child,100007,100161,disease,hyperkalemic renal tubular acidosis,MONDO,27478,8369_11422_9967_8368_15827_17828_1909_18440_17829,disease,renal tubular acidosis,MONDO_grouped
+disease_disease,parent-child,100008,100163,disease,COVID-19–associated multisystem inflammatory syndrome in children,MONDO,39873,100096,disease,COVID-19,MONDO
+disease_disease,parent-child,100008,100163,disease,COVID-19–associated multisystem inflammatory syndrome in children,MONDO,39874,100320,disease,sequela of COVID-19,MONDO
+disease_disease,parent-child,27653,100164_16391,disease,permanent neonatal diabetes mellitus,MONDO_grouped,35515,19052,disease,inborn errors of metabolism,MONDO
+disease_disease,parent-child,27654,20525_12522_30089_30088_11073_12480_30087_100165,disease,neonatal diabetes mellitus,MONDO_grouped,35458,6025,disease,autosomal recessive disease,MONDO
+disease_disease,parent-child,27567,14376_13657_54837_30918_20847_13820_14486_13805_30917_12947_7974_13581_14855_30910_14858_30911_14482_14599_12869_30914_13658_30922_13819_14699_30920_13821_12960_30919_13656_14357_14580_30913_30916_13266_13509_14842_14678_13655_14617_12946_30912_100172,disease,"intellectual disability, autosomal dominant",MONDO_grouped,35655,426,disease,autosomal dominant disease,MONDO
+disease_disease,parent-child,27567,14376_13657_54837_30918_20847_13820_14486_13805_30917_12947_7974_13581_14855_30910_14858_30911_14482_14599_12869_30914_13658_30922_13819_14699_30920_13821_12960_30919_13656_14357_14580_30913_30916_13266_13509_14842_14678_13655_14617_12946_30912_100172,disease,"intellectual disability, autosomal dominant",MONDO_grouped,35464,19117,disease,genetic nervous system disorder,MONDO
+disease_disease,parent-child,27567,14376_13657_54837_30918_20847_13820_14486_13805_30917_12947_7974_13581_14855_30910_14858_30911_14482_14599_12869_30914_13658_30922_13819_14699_30920_13821_12960_30919_13656_14357_14580_30913_30916_13266_13509_14842_14678_13655_14617_12946_30912_100172,disease,"intellectual disability, autosomal dominant",MONDO_grouped,35692,1071,disease,intellectual disability,MONDO
+disease_disease,parent-child,38904,100175,disease,TTN-related myopathy,MONDO,38864,16191,disease,qualitative or quantitative defects of titin,MONDO
+disease_disease,parent-child,38904,100175,disease,TTN-related myopathy,MONDO,38380,2921_19952_18701,disease,congenital myopathy,MONDO_grouped
+disease_disease,parent-child,100009,100176,disease,AP-4 deficiency syndrome,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,38255,100184,disease,GTP cyclohydrolase I deficiency,MONDO,38742,45014,disease,tetrahydrobiopterin metabolic process disease,MONDO
+disease_disease,parent-child,100010,100185,disease,immune reconstitution inflammatory syndrome,MONDO,35638,21166,disease,inflammatory disease,MONDO
+disease_disease,parent-child,100010,100185,disease,immune reconstitution inflammatory syndrome,MONDO,35762,5046,disease,immune system disease,MONDO
+disease_disease,parent-child,29988,100186,disease,GTP cyclohydrolase I deficiency with hyperphenylalaninemia,MONDO,38743,16543,disease,hyperphenylalaninemia due to tetrahydrobiopterin deficiency,MONDO
+disease_disease,parent-child,29988,100186,disease,GTP cyclohydrolase I deficiency with hyperphenylalaninemia,MONDO,38255,100184,disease,GTP cyclohydrolase I deficiency,MONDO
+disease_disease,parent-child,100011,100188,disease,combined ApoA-I and ApoC-III deficiency,MONDO,31208,11393_17773_32766,disease,hypoalphalipoproteinemia,MONDO_grouped
+disease_disease,parent-child,39531,100192,disease,liver failure,MONDO,35565,5154,disease,liver disease,MONDO
+disease_disease,parent-child,94774,100193,disease,chronic liver failure,MONDO,39531,100192,disease,liver failure,MONDO
+disease_disease,parent-child,100012,100194,disease,pregnancy associated osteoporosis,MONDO,35639,24575,disease,pregnancy disorder,MONDO
+disease_disease,parent-child,100012,100194,disease,pregnancy associated osteoporosis,MONDO,29614,5298,disease,osteoporosis,MONDO
+disease_disease,parent-child,31341,10252_100195,disease,X-linked intellectual disability with hypopituitarism,MONDO_grouped,38443,20119,disease,X-linked syndromic intellectual disability,MONDO
+disease_disease,parent-child,38198,100196,disease,TPM2-related myopathy,MONDO,39192,17303,disease,qualitative or quantitative defects of tropomyosin,MONDO
+disease_disease,parent-child,38198,100196,disease,TPM2-related myopathy,MONDO,38380,2921_19952_18701,disease,congenital myopathy,MONDO_grouped
+disease_disease,parent-child,39719,42974_100197_100203_100204_100205,disease,parainfluenza infectious disease,MONDO_grouped,37812,5896,disease,Paramyxoviridae infectious disease,MONDO
+disease_disease,parent-child,95064,100209_26404_26426,disease,"X inactivation, familial skewed",MONDO_grouped,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,39875,100210,disease,growth hormone insensitivity syndrome with immune dysregulation,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,39875,100210,disease,growth hormone insensitivity syndrome with immune dysregulation,MONDO,33350,15892,disease,growth hormone insensitivity syndrome,MONDO
+disease_disease,parent-child,28186,100211,disease,"growth hormone insensitivity with immune dysregulation 1, autosomal recessive",MONDO,35458,6025,disease,autosomal recessive disease,MONDO
+disease_disease,parent-child,28186,100211,disease,"growth hormone insensitivity with immune dysregulation 1, autosomal recessive",MONDO,39875,100210,disease,growth hormone insensitivity syndrome with immune dysregulation,MONDO
+disease_disease,parent-child,28186,100211,disease,"growth hormone insensitivity with immune dysregulation 1, autosomal recessive",MONDO,38629,18035,disease,syndrome with combined immunodeficiency,MONDO
+disease_disease,parent-child,39876,100212,disease,IFAP syndrome,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,39876,100212,disease,IFAP syndrome,MONDO,38175,15331,disease,malformation syndrome with skin/mucosae involvement,MONDO
+disease_disease,parent-child,30007,100213,disease,IFAP syndrome with or without BRESHECK syndrome,MONDO,35429,21034,disease,genetic alopecia,MONDO
+disease_disease,parent-child,30007,100213,disease,IFAP syndrome with or without BRESHECK syndrome,MONDO,39876,100212,disease,IFAP syndrome,MONDO
+disease_disease,parent-child,30007,100213,disease,IFAP syndrome with or without BRESHECK syndrome,MONDO,29420,10622_17264,disease,recessive X-linked ichthyosis,MONDO_grouped
+disease_disease,parent-child,30007,100213,disease,IFAP syndrome with or without BRESHECK syndrome,MONDO,35497,15327,disease,developmental anomaly of metabolic origin,MONDO
+disease_disease,parent-child,31314,100220_100215_100214,disease,Rajab interstitial lung disease with brain calcifications,MONDO_grouped,35464,19117,disease,genetic nervous system disorder,MONDO
+disease_disease,parent-child,31314,100220_100215_100214,disease,Rajab interstitial lung disease with brain calcifications,MONDO_grouped,35458,6025,disease,autosomal recessive disease,MONDO
+disease_disease,parent-child,28526,100219,disease,"growth hormone insensitivity syndrome with immune dysregulation 2, autosomal dominant",MONDO,39875,100210,disease,growth hormone insensitivity syndrome with immune dysregulation,MONDO
+disease_disease,parent-child,27870,100221,disease,IFAP syndrome 2,MONDO,39876,100212,disease,IFAP syndrome,MONDO
+disease_disease,parent-child,100013,100222,disease,A20 haploinsufficiency,MONDO,38452,15710,disease,immune dysregulation disease with immunodeficiency,MONDO
+disease_disease,parent-child,30935,100224_100223,disease,"mitochondrial complex I deficiency, nuclear",MONDO_grouped,32774,100133,disease,mitochondrial complex I deficiency,MONDO
+disease_disease,parent-child,30935,100224_100223,disease,"mitochondrial complex I deficiency, nuclear",MONDO_grouped,35512,2320,disease,congenital nervous system disorder,MONDO
+disease_disease,parent-child,30935,100224_100223,disease,"mitochondrial complex I deficiency, nuclear",MONDO_grouped,35505,19058,disease,neurometabolic disease,MONDO
+disease_disease,parent-child,30935,100224_100223,disease,"mitochondrial complex I deficiency, nuclear",MONDO_grouped,38594,16805,disease,isolated oxidative phosphorylation complex disorder,MONDO
+disease_disease,parent-child,30935,100224_100223,disease,"mitochondrial complex I deficiency, nuclear",MONDO_grouped,35860,9637,disease,inborn mitochondrial myopathy,MONDO
+disease_disease,parent-child,38702,100225,disease,collagen 6-related myopathy,MONDO,39877,16148,disease,qualitative or quantitative defects of collagen 6,MONDO
+disease_disease,parent-child,28534,11733_100226,disease,parasomnia,MONDO_grouped,27933,8187_2050_5618_5451_5371_100081_5383_1942_1098_3265_11924_12384,disease,anxiety disorder,MONDO_grouped
+disease_disease,parent-child,38948,100228,disease,LAMA2-related muscular dystrophy,MONDO,39878,16149,disease,qualitative or quantitative defects of merosin,MONDO
+disease_disease,parent-child,38948,100228,disease,LAMA2-related muscular dystrophy,MONDO,31181,11486_12279_19950_20121_23595_18281,disease,muscular dystrophy,MONDO_grouped
+disease_disease,parent-child,27592,14709_24544_100229,disease,Heimler syndrome,MONDO_grouped,27450,13967_13950_13931_13952_18264_54549_30899_13942_13938_13948_8736_13949_13937_13945_13930_13933_11683_9959_13936_8745_8746_13932_8953_13951_14127_11101_8954_13939_13943_14070_11749_8747_13927_18910_18135_19234_20275,disease,peroxisome biogenesis disorder,MONDO_grouped
+disease_disease,parent-child,100014,100230,disease,fatty acyl-CoA reductase 1 dysregulation,MONDO,39093,17986,disease,disorder of plasmalogens biosynthesis,MONDO
+disease_disease,parent-child,100014,100230,disease,fatty acyl-CoA reductase 1 dysregulation,MONDO,35655,426,disease,autosomal dominant disease,MONDO
+disease_disease,parent-child,95121,100231,disease,"psoriatic arthritis, susceptibility to, 1",MONDO,39879,100232,disease,"'psoriatic arthritis, susceptibility to",MONDO
+disease_disease,parent-child,39879,100232,disease,"'psoriatic arthritis, susceptibility to",MONDO,35439,20573,disease,inherited disease susceptibility,MONDO
+disease_disease,parent-child,100015,100233,disease,long COVID-19,MONDO,39874,100320,disease,sequela of COVID-19,MONDO
+disease_disease,parent-child,38906,100234,disease,paroxysmal familial ventricular fibrillation,MONDO,39880,190,disease,ventricular fibrillation (disease),MONDO
+disease_disease,parent-child,38190,100237,disease,inherited cutis laxa,MONDO,39265,16175,disease,cutis laxa,MONDO
+disease_disease,parent-child,38190,100237,disease,inherited cutis laxa,MONDO,35827,24255,disease,genetic skin disease,MONDO
+disease_disease,parent-child,38277,100238,disease,inherited Fanconi renotubular syndrome,MONDO,38530,15962,disease,inherited renal tubular disease,MONDO
+disease_disease,parent-child,38438,1560_100239_1878,disease,hypertrophic pyloric stenosis,MONDO_grouped,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,38276,100240,disease,inherited thrombophilia,MONDO,36269,21181,disease,inherited blood coagulation disorder,MONDO
+disease_disease,parent-child,38471,100241,disease,inherited thrombocytopenia,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,28059,14695_24498_13093_100242_13092_11800_13094_13095_13096_13097,disease,glioma susceptibility,MONDO_grouped,35439,20573,disease,inherited disease susceptibility,MONDO
+disease_disease,parent-child,27950,10438_14166_19533_100245_100243_100244,disease,paroxysmal nocturnal hemoglobinuria,MONDO_grouped,35508,2525,disease,inherited lipid metabolism disorder,MONDO
+disease_disease,parent-child,27950,10438_14166_19533_100245_100243_100244,disease,paroxysmal nocturnal hemoglobinuria,MONDO_grouped,36268,3689,disease,familial hemolytic anemia,MONDO
+disease_disease,parent-child,27950,10438_14166_19533_100245_100243_100244,disease,paroxysmal nocturnal hemoglobinuria,MONDO_grouped,30012,12123_54559_8909_26765_14904_11291_26729_30043_15286_18292_18293_5500_5501,disease,congenital disorder of glycosylation,MONDO_grouped
+disease_disease,parent-child,27950,10438_14166_19533_100245_100243_100244,disease,paroxysmal nocturnal hemoglobinuria,MONDO_grouped,39415,24321,disease,disorder of GPI anchor biosynthesis,MONDO
+disease_disease,parent-child,27950,10438_14166_19533_100245_100243_100244,disease,paroxysmal nocturnal hemoglobinuria,MONDO_grouped,39881,3656,disease,hemoglobinuria,MONDO
+disease_disease,parent-child,27950,10438_14166_19533_100245_100243_100244,disease,paroxysmal nocturnal hemoglobinuria,MONDO_grouped,37183,3664,disease,hemolytic anemia,MONDO
+disease_disease,parent-child,27950,10438_14166_19533_100245_100243_100244,disease,paroxysmal nocturnal hemoglobinuria,MONDO_grouped,35517,6504,disease,acquired metabolic disease,MONDO
+disease_disease,parent-child,27950,10438_14166_19533_100245_100243_100244,disease,paroxysmal nocturnal hemoglobinuria,MONDO_grouped,38709,15610,disease,acquired aplastic anemia,MONDO
+disease_disease,parent-child,28017,11845_12441_11851_11847_8000_12440_11850_12715_100246_13344_12210_12303_12331,disease,"migraine with or without aura, susceptibility to",MONDO_grouped,35439,20573,disease,inherited disease susceptibility,MONDO
+disease_disease,parent-child,30436,13563_10466_14165_100247,disease,multiple congenital anomalies-hypotonia-seizures syndrome,MONDO_grouped,35498,43005,disease,genetic multiple congenital anomalies/dysmorphic syndrome,MONDO
+disease_disease,parent-child,30436,13563_10466_14165_100247,disease,multiple congenital anomalies-hypotonia-seizures syndrome,MONDO_grouped,35496,15159,disease,multiple congenital anomalies/dysmorphic syndrome-intellectual disability,MONDO
+disease_disease,parent-child,32173,100249_16281_17576,disease,"46,XX disorder of sex development",MONDO_grouped,38070,20090,disease,male infertility due to gonadal dysgenesis,MONDO
+disease_disease,parent-child,94894,100251,disease,familial hyperphosphatemic tumoral calcinosis/hyperphosphatemic hyperostosis syndrome,MONDO,39882,17743,disease,disorder of O-N-acetylgalactosaminylglycan synthesis,MONDO
+disease_disease,parent-child,94894,100251,disease,familial hyperphosphatemic tumoral calcinosis/hyperphosphatemic hyperostosis syndrome,MONDO,30012,12123_54559_8909_26765_14904_11291_26729_30043_15286_18292_18293_5500_5501,disease,congenital disorder of glycosylation,MONDO_grouped
+disease_disease,parent-child,94894,100251,disease,familial hyperphosphatemic tumoral calcinosis/hyperphosphatemic hyperostosis syndrome,MONDO,32506,18891,disease,familial tumoral calcinosis,MONDO
+disease_disease,parent-child,28018,100253,disease,Roberts-SC phocomelia syndrome,MONDO,35458,6025,disease,autosomal recessive disease,MONDO
+disease_disease,parent-child,28018,100253,disease,Roberts-SC phocomelia syndrome,MONDO,35690,2254,disease,syndromic disease,MONDO
+disease_disease,parent-child,29957,100255,disease,adenosine kinase deficiency,MONDO,32229,15802_19502_509,disease,non-syndromic intellectual disability,MONDO_grouped
+disease_disease,parent-child,29957,100255,disease,adenosine kinase deficiency,MONDO,38936,351,disease,disorder of methionine catabolism,MONDO
+disease_disease,parent-child,29957,100255,disease,adenosine kinase deficiency,MONDO,35505,19058,disease,neurometabolic disease,MONDO
+disease_disease,parent-child,29957,100255,disease,adenosine kinase deficiency,MONDO,35662,19213,disease,cerebral organic aciduria,MONDO
+disease_disease,parent-child,32213,100280,disease,Waldenstrom macroglobulinemia,MONDO,37796,16180,disease,hematological disease associated with an acquired peripheral neuropathy,MONDO
+disease_disease,parent-child,32213,100280,disease,Waldenstrom macroglobulinemia,MONDO,39883,432,disease,lymphoplasmacytic lymphoma,MONDO
+disease_disease,parent-child,32213,100280,disease,Waldenstrom macroglobulinemia,MONDO,37647,17594,disease,indolent B-cell non-Hodgkin lymphoma,MONDO
+disease_disease,parent-child,32213,100280,disease,Waldenstrom macroglobulinemia,MONDO,35515,19052,disease,inborn errors of metabolism,MONDO
+disease_disease,parent-child,30876,100282,disease,SC phocomelia syndrome,MONDO,28018,100253,disease,Roberts-SC phocomelia syndrome,MONDO
+disease_disease,parent-child,27376,10283_10460_30908_10427_10407_15601_10417_10661_10355_10306_10658_10319_10285_10286_10277_10500_10574_10398_10270_10664_10409_10461_10501_10402_10483_10729_19422_19423_19420_19421_19769_19766_19181_100284_17616,disease,X-linked intellectual disability,MONDO_grouped,35464,19117,disease,genetic nervous system disorder,MONDO
+disease_disease,parent-child,27376,10283_10460_30908_10427_10407_15601_10417_10661_10355_10306_10658_10319_10285_10286_10277_10500_10574_10398_10270_10664_10409_10461_10501_10402_10483_10729_19422_19423_19420_19421_19769_19766_19181_100284_17616,disease,X-linked intellectual disability,MONDO_grouped,38790,425,disease,X-linked disease,MONDO
+disease_disease,parent-child,27376,10283_10460_30908_10427_10407_15601_10417_10661_10355_10306_10658_10319_10285_10286_10277_10500_10574_10398_10270_10664_10409_10461_10501_10402_10483_10729_19422_19423_19420_19421_19769_19766_19181_100284_17616,disease,X-linked intellectual disability,MONDO_grouped,35692,1071,disease,intellectual disability,MONDO
+disease_disease,parent-child,32003,100285,disease,extrahepatic biliary atresia,MONDO,32615,8867,disease,biliary atresia,MONDO
+disease_disease,parent-child,100016,100286,disease,respiratory syncytial virus bronchiolitis,MONDO,39884,1577,disease,respiratory syncytial virus infectious disease,MONDO
+disease_disease,parent-child,100016,100286,disease,respiratory syncytial virus bronchiolitis,MONDO,39141,2465,disease,bronchiolitis (disease),MONDO
+disease_disease,parent-child,29419,100288,disease,enhanced S-cone syndrome,MONDO,38308,20248_1457,disease,vitreoretinal degeneration,MONDO_grouped
+disease_disease,parent-child,95078,100289,disease,Goldmann-Favre syndrome,MONDO,38308,20248_1457,disease,vitreoretinal degeneration,MONDO_grouped
+disease_disease,parent-child,100017,100290,disease,colon serrated polyposis,MONDO,37912,21400,disease,polyp of colon,MONDO
+disease_disease,parent-child,100017,100290,disease,colon serrated polyposis,MONDO,33311,15524,disease,hyperplastic polyposis syndrome,MONDO
+disease_disease,parent-child,100018,100291,disease,early T cell progenitor acute lymphoblastic leukemia,MONDO,30654,4948_872_4963_20511_4947_814,disease,acute lymphoblastic/lymphocytic leukemia,MONDO_grouped
+disease_disease,parent-child,28657,100294_31230,disease,"mitochondrial complex II deficiency, nuclear",MONDO_grouped,38594,16805,disease,isolated oxidative phosphorylation complex disorder,MONDO
+disease_disease,parent-child,35654,100308,disease,atactic disorder,MONDO,35742,2602,disease,central nervous system disease,MONDO
+disease_disease,parent-child,38158,100309,disease,hereditary ataxia,MONDO,35464,19117,disease,genetic nervous system disorder,MONDO
+disease_disease,parent-child,38158,100309,disease,hereditary ataxia,MONDO,35654,100308,disease,atactic disorder,MONDO
+disease_disease,parent-child,39139,100310,disease,hereditary cerebellar ataxia,MONDO,36976,17663,disease,inherited tremor disorder,MONDO
+disease_disease,parent-child,39139,100310,disease,hereditary cerebellar ataxia,MONDO,38158,100309,disease,hereditary ataxia,MONDO
+disease_disease,parent-child,39139,100310,disease,hereditary cerebellar ataxia,MONDO,39885,437,disease,cerebellar ataxia,MONDO
+disease_disease,parent-child,38964,100311,disease,sensory ataxia,MONDO,35654,100308,disease,atactic disorder,MONDO
+disease_disease,parent-child,100019,100312,disease,vestibular ataxia,MONDO,38964,100311,disease,sensory ataxia,MONDO
+disease_disease,parent-child,39871,100318,disease,COVID-19 or sequela,MONDO,37691,100321,disease,viral disease or post-viral disorder,MONDO
+disease_disease,parent-child,100020,100319,disease,COVID-19–associated multisystem inflammatory syndrome in adults,MONDO,39874,100320,disease,sequela of COVID-19,MONDO
+disease_disease,parent-child,39874,100320,disease,sequela of COVID-19,MONDO,39871,100318,disease,COVID-19 or sequela,MONDO
+disease_disease,parent-child,39874,100320,disease,sequela of COVID-19,MONDO,35830,21674,disease,post-viral disorder,MONDO
+disease_disease,parent-child,37691,100321,disease,viral disease or post-viral disorder,MONDO,35856,1,disease,disease or disorder,MONDO
+disease_disease,parent-child,27527,31332_100326_31009,disease,Glanzmann thrombasthenia,MONDO_grouped,38300,16629,disease,hemorrhagic disorder due to a platelet anomaly,MONDO
+disease_disease,parent-child,27527,31332_100326_31009,disease,Glanzmann thrombasthenia,MONDO_grouped,38429,9,disease,"inherited bleeding disorder, platelet-type",MONDO
+disease_disease,parent-child,27527,31332_100326_31009,disease,Glanzmann thrombasthenia,MONDO_grouped,36269,21181,disease,inherited blood coagulation disorder,MONDO
+disease_disease,parent-child,30742,31446_100327_31003,disease,"hypercholanemia, familial",MONDO_grouped,38577,15581,disease,bile acid synthesis defect with cholestasis and malabsorption,MONDO
+disease_disease,parent-child,39784,100328,disease,"microcephaly, epilepsy, and diabetes syndrome",MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,39103,100337,disease,SEC61A1 deficiency,MONDO,35432,3847,disease,Mendelian disease,MONDO
+disease_disease,parent-child,30072,11175_100340_100339,disease,friedreich ataxia,MONDO_grouped,38260,16329,disease,familial syndrome associated with hypertrophic cardiomyopathy,MONDO
+disease_disease,parent-child,30072,11175_100340_100339,disease,friedreich ataxia,MONDO_grouped,35505,19058,disease,neurometabolic disease,MONDO
+disease_disease,parent-child,30072,11175_100340_100339,disease,friedreich ataxia,MONDO_grouped,38499,20044_20046_15244_20047,disease,autosomal recessive cerebellar ataxia,MONDO_grouped
+disease_disease,parent-child,30072,11175_100340_100339,disease,friedreich ataxia,MONDO_grouped,36143,15368,disease,neuro-ophthalmological disease,MONDO
+disease_disease,parent-child,30072,11175_100340_100339,disease,friedreich ataxia,MONDO_grouped,38688,16136,disease,cerebellar ataxia with peripheral neuropathy,MONDO
+disease_disease,parent-child,36712,100342,disease,malignant glioma,MONDO,35788,2714,disease,central nervous system cancer,MONDO
+disease_disease,parent-child,36712,100342,disease,malignant glioma,MONDO,37572,20665,disease,high grade malignant neoplasm,MONDO
+disease_disease,parent-child,36712,100342,disease,malignant glioma,MONDO,35786,21042,disease,glioma,MONDO
+disease_disease,parent-child,29771,6065_100345,disease,lactose intolerance,MONDO_grouped,36648,19214,disease,inborn carbohydrate metabolic disorder,MONDO
+disease_disease,parent-child,29771,6065_100345,disease,lactose intolerance,MONDO_grouped,37635,15188,disease,metabolic disease with intestinal involvement,MONDO
+disease_disease,parent-child,29771,6065_100345,disease,lactose intolerance,MONDO_grouped,36940,5137,disease,nutritional disorder,MONDO
+disease_disease,parent-child,29771,6065_100345,disease,lactose intolerance,MONDO_grouped,36011,20598,disease,malabsorption syndrome,MONDO
+disease_disease,parent-child,33104,100347,disease,carcinoid syndrome,MONDO,35690,2254,disease,syndromic disease,MONDO
+disease_disease,parent-child,100021,200000,disease,uterine ligament adenosarcoma,MONDO,39886,2876,disease,cervical adenosarcoma,MONDO
+disease_disease,parent-child,100021,200000,disease,uterine ligament adenosarcoma,MONDO,36818,3612,disease,uterine ligament cancer,MONDO
+disease_disease,parent-child,100022,300000,disease,SSR3-CDG,MONDO,30012,12123_54559_8909_26765_14904_11291_26729_30043_15286_18292_18293_5500_5501,disease,congenital disorder of glycosylation,MONDO_grouped
+disease_disease,parent-child,100023,400000,disease,small intestinal bacterial overgrowth,MONDO,35564,43424,disease,digestive system infectious disease,MONDO
+disease_disease,parent-child,100023,400000,disease,small intestinal bacterial overgrowth,MONDO,36094,24635,disease,small intestine disease,MONDO
+disease_disease,parent-child,100024,400002,disease,calcium-alkali syndrome,MONDO,36278,5557,disease,calcium metabolic disease,MONDO
+disease_disease,parent-child,100025,400003,disease,skeletal fluorosis,MONDO,35457,5066,disease,metabolic disease,MONDO
+disease_disease,parent-child,100026,400004,disease,phrynoderma,MONDO,38028,19268,disease,epidermal disease,MONDO
+disease_disease,parent-child,100027,400005,disease,refeeding syndrome,MONDO,36940,5137,disease,nutritional disorder,MONDO
+disease_disease,parent-child,32923,19637,disease,renal hypoplasia (disease),MONDO,33378,18470,disease,renal agenesis (disease),MONDO
+disease_disease,parent-child,84227,1306,disease,recurrent corneal erosion,MONDO,33567,4577,disease,corneal ulcer,MONDO
+disease_disease,parent-child,38720,5803_18619,disease,hyperinsulinemic hypoglycemia,MONDO_grouped,33659,2177,disease,hyperinsulinism (disease),MONDO
+disease_disease,parent-child,37169,5236,disease,xanthoma (disease),MONDO,33578,2615,disease,xanthomatosis (disease),MONDO
+disease_disease,parent-child,33655,1271,disease,lens subluxation (disease),MONDO,33674,20236,disease,lens position anomaly,MONDO
+disease_disease,parent-child,31396,10029,disease,situs inversus,MONDO,33406,15661,disease,dextrocardia (disease),MONDO
+disease_disease,parent-child,33695,5347,disease,hypertriglyceridemia (disease),MONDO,33658,21187_11237_11470,disease,hyperlipidemia,MONDO_grouped
+disease_disease,parent-child,33571,7591,disease,facial hypertrichosis (disease),MONDO,33616,19280,disease,hypertrichosis (disease),MONDO
+disease_disease,parent-child,36312,5264,disease,transient ischemic attack (disease),MONDO,33598,5098,disease,stroke disorder,MONDO
+disease_disease,parent-child,33600,1147,disease,meningocele (disease),MONDO,33617,859_8449,disease,spina bifida,MONDO_grouped
+disease_disease,parent-child,33685,19773,disease,myelomeningocele,MONDO,33600,1147,disease,meningocele (disease),MONDO
+disease_disease,parent-child,30276,9172,disease,enterocolitis (disease),MONDO,33702,5292,disease,colitis (disease),MONDO
+disease_disease,parent-child,33621,4967,disease,acute lymphoblastic leukemia (disease),MONDO,28465,10643,disease,acute leukemia (disease),MONDO
+disease_disease,parent-child,31218,12208_19306,disease,congenital ichthyosiform erythroderma,MONDO_grouped,33648,19269,disease,ichthyosis (disease),MONDO
+disease_disease,parent-child,36091,5642,disease,atopic conjunctivitis,MONDO,33581,3799,disease,conjunctivitis (disease),MONDO
+disease_disease,parent-child,28482,13225_12923_12071_10020_6536,disease,congenital generalized lipodystrophy,MONDO_grouped,33711,6573,disease,lipodystrophy (disease),MONDO
+disease_disease,parent-child,28880,10562,disease,colonic atresia (disease),MONDO,33620,1045,disease,intestinal atresia (disease),MONDO
+disease_disease,parent-child,39366,1280,disease,choroiditis,MONDO,33654,20283_6651,disease,uveitis,MONDO_grouped
+disease_disease,parent-child,30820,11927,disease,tufted angioma (disease),MONDO,33562,6500_3096_2323,disease,hemangioma,MONDO_grouped
+disease_disease,parent-child,31100,9808,disease,osteoid osteoma (disease),MONDO,38406,5166,disease,osteoma (disease),MONDO
+disease_disease,parent-child,37694,3308,disease,pleural mesothelioma,MONDO,30725,6292,disease,malignant mesothelioma (disease),MONDO
+disease_disease,parent-child,36511,6362,disease,peritoneal mesothelioma (disease),MONDO,30725,6292,disease,malignant mesothelioma (disease),MONDO
+disease_disease,parent-child,37343,3669,disease,testicular seminoma,MONDO,33709,2598,disease,germinoma (disease),MONDO
+disease_disease,parent-child,37108,3002,disease,dysgerminoma (disease),MONDO,33709,2598,disease,germinoma (disease),MONDO
+disease_disease,parent-child,94625,6947,disease,renovascular hypertension (disease),MONDO,33577,5044,disease,hypertensive disorder,MONDO
